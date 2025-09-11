@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Report & LLM Results - Model: mistral:latest</title>
+<style>
+body{font-family:Arial,Helvetica,sans-serif;margin:20px;}
+table{border-collapse:collapse;width:100%;}
+th,td{border:1px solid #ddd;padding:8px;vertical-align:top;}
+th{background:#f5f5f5;text-align:left;}
+tr:nth-child(even){background:#fafafa;}
+pre{white-space:pre-wrap;word-wrap:break-word;margin:0;}
+a.prompt{font-size:12px;color:#0366d6;text-decoration:none;}
+a.prompt:hover{text-decoration:underline;}
+</style>
+</head>
+<body>
+<h1>Report & LLM Results</h1>
+<p><strong>Model:</strong> mistral:latest 
+<a class="prompt" href="#" title="
+You are a radiologist’s assistant. Extract ONLY positive (abnormal or clinically significant) findings 
+from the following radiology report.
+
+⚠️ IMPORTANT RULES:
+- If a condition is mentioned with negation (e.g., &quot;no&quot;, &quot;without&quot;, &quot;negative for&quot;, &quot;absence of&quot;, 
+  &quot;not seen&quot;, &quot;normal&quot;, &quot;unremarkable&quot;), it is NOT a positive finding. Ignore it.
+- Do NOT list conditions that are ruled out. 
+- Do NOT rephrase negatives into positives.
+
+✅ ONLY include:
+- Abnormal findings (e.g., &quot;fracture&quot;, &quot;pleural effusion&quot;, &quot;mass&quot;, &quot;DVT identified&quot;)
+- Pathological findings
+- Clinically significant findings
+
+If there are no positive findings, return EXACTLY:
+&quot;No positive findings&quot;
+
+REPORT:
+NUC HEPATOBILIARY
+Procedure:
+Nuclear Medicine Hepatobiliary (HIDA) Scan
+Technique:
+Following intravenous administration of radiopharmaceutical (Tc-99m mebrofenin or equivalent), dynamic imaging of the abdomen was performed in the anterior projection. Additional delayed images and/or pharmacologic intervention (morphine or cholecystokinin CCK) were obtained as indicated. 8.7 mCu Tc-99m Choletec
+History:
+Abnormal Liver Function Tests RUQ pain x 2 weeks Diarrhea/constipation
+Findings:
+Liver:
+Prompt homogeneous radiotracer uptake within the hepatic parenchyma. No evidence of focal hepatic dysfunction.
+Intrahepatic Biliary Radicles:
+No abnormal radiotracer retention or biliary dilatation.
+Gallbladder:
+Normal filling within 60 minutes, indicating patency of the cystic duct.
+Common Bile Duct:
+Normal clearance of radiotracer into the small bowel, indicating patency of the common bile duct.
+Bowel:
+Prompt visualization of tracer within the small intestine.
+Ejection Fraction (if CCK performed):
+64% EF at 30 min
+Impression:
+Normal hepatobiliary scintigraphy. Patent cystic and common bile ducts. Normal gallbladder ejection fraction.
+
+POSITIVE FINDINGS:
+">Prompt</a><br>Generated: 2025-08-27 16:06:26</p>
+<table>
+<thead><tr><th>Type</th><th>Exam Type</th><th>Report</th><th>LLM Response</th></tr></thead>
+<tbody>
+<tr><td>Final</td><td>NUC HEPATOBILIARY</td><td><pre>NUC HEPATOBILIARY
+Procedure:
+Nuclear Medicine Hepatobiliary (HIDA) Scan
+Technique:
+Following intravenous administration of radiopharmaceutical (Tc-99m mebrofenin or equivalent), dynamic imaging of the abdomen was performed in the anterior projection. Additional delayed images and/or pharmacologic intervention (morphine or cholecystokinin CCK) were obtained as indicated. 8.7 mCu Tc-99m Choletec
+History:
+Abnormal Liver Function Tests RUQ pain x 2 weeks Diarrhea/constipation
+Findings:
+Liver:
+Prompt homogeneous radiotracer uptake within the hepatic parenchyma. No evidence of focal hepatic dysfunction.
+Intrahepatic Biliary Radicles:
+No abnormal radiotracer retention or biliary dilatation.
+Gallbladder:
+Normal filling within 60 minutes, indicating patency of the cystic duct.
+Common Bile Duct:
+Normal clearance of radiotracer into the small bowel, indicating patency of the common bile duct.
+Bowel:
+Prompt visualization of tracer within the small intestine.
+Ejection Fraction (if CCK performed):
+64% EF at 30 min
+Impression:
+Normal hepatobiliary scintigraphy. Patent cystic and common bile ducts. Normal gallbladder ejection fraction.</pre></td><td><pre> No positive findings</pre></td></tr></tbody>
+</table>
+</body>
+</html>

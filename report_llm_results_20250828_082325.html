@@ -1,0 +1,1719 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Report & LLM Results - Model: mistral:latest</title>
+<style>
+body{font-family:Arial,Helvetica,sans-serif;margin:20px;}
+table{border-collapse:collapse;width:100%;}
+th,td{border:1px solid #ddd;padding:8px;vertical-align:top;}
+th{background:#f5f5f5;text-align:left;}
+tr:nth-child(even){background:#fafafa;}
+pre{white-space:pre-wrap;word-wrap:break-word;margin:0;}
+a.prompt{font-size:12px;color:#0366d6;text-decoration:none;}
+a.prompt:hover{text-decoration:underline;}
+</style>
+</head>
+<body>
+<h1>Report & LLM Results</h1>
+<p><strong>Model:</strong> mistral:latest 
+<a class="prompt" href="#" title="
+You are a radiologist’s assistant. Extract ONLY positive (abnormal or clinically significant) findings 
+from the following radiology report.
+
+⚠️ IMPORTANT RULES:
+- If a condition is mentioned with negation (e.g., &quot;no&quot;, &quot;without&quot;, &quot;negative for&quot;, &quot;absence of&quot;, 
+  &quot;not seen&quot;, &quot;normal&quot;, &quot;unremarkable&quot;), it is NOT a positive finding. Ignore it.
+- Do NOT list conditions that are ruled out. 
+- Do NOT rephrase negatives into positives.
+
+✅ ONLY include:
+- Abnormal findings (e.g., &quot;fracture&quot;, &quot;pleural effusion&quot;, &quot;mass&quot;, &quot;DVT identified&quot;)
+- Pathological findings
+- Clinically significant findings
+
+If there are no positive findings, return EXACTLY:
+&quot;No positive findings&quot;
+
+REPORT:
+CT ABDOMEN &amp; PELVIS With IV Contrast
+Procedure: CT of the abdomen and pelvis performed with IV contrast on August 15, 2025.  Examination performed with axial imaging and sagittal and coronal reconstruction images.  Examination performed according to as low as reasonably achievable dose protocol.
+FINDINGS:
+Multiple small hepatic cysts in the right hepatic lobe.
+Fatty infiltration of the liver.
+No acute process seen in the spleen, gallbladder, pancreas, adrenal glands, and kidneys.
+Small volume of free fluid in the lower posterior pelvis.
+Normal appendix is well seen.
+No free fluid or free air.
+Very small cyst at the midpole of the left kidney.
+Very small cyst at the lower pole of the left kidney seen best on image 43, series 2.
+Right and left lower pelvic phleboliths.
+Small right pleural effusion with minimal atelectasis at the right lung base.
+Gastroduodenal wall thickening possibly due to mild gastritis
+No pancreatitis or cholecystitis.
+Impression:
+Multiple small right hepatic cysts.
+Small right pleural effusion with mild compressive atelectasis at the right lung base.
+Fatty infiltration of the liver.
+Very small left renal cortical cysts at the midpole and at the lower pole of the left kidney.
+Small volume of free fluid in the lower posterior pelvis.
+Gastroduodenal wall thickening suggestive of underlying gastritis in the upper abdomen near the midline and right upper quadrant.
+No pancreatitis.
+No cholecystitis.
+
+POSITIVE FINDINGS:
+">Prompt</a><br>Generated: 2025-08-28 08:31:50</p>
+<table>
+<thead><tr><th>Type</th><th>Exam Type</th><th>Report</th><th>LLM Response</th></tr></thead>
+<tbody>
+<tr><td>Final</td><td>CT ABDOMEN &amp; PELVIS With IV Contrast</td><td><pre>CT ABDOMEN &amp; PELVIS With IV Contrast
+Procedure: CT of the abdomen and pelvis performed with IV contrast on August 15, 2025.  Examination performed with axial imaging and sagittal and coronal reconstruction images.  Examination performed according to as low as reasonably achievable dose protocol.
+FINDINGS:
+Multiple small hepatic cysts in the right hepatic lobe.
+Fatty infiltration of the liver.
+No acute process seen in the spleen, gallbladder, pancreas, adrenal glands, and kidneys.
+Small volume of free fluid in the lower posterior pelvis.
+Normal appendix is well seen.
+No free fluid or free air.
+Very small cyst at the midpole of the left kidney.
+Very small cyst at the lower pole of the left kidney seen best on image 43, series 2.
+Right and left lower pelvic phleboliths.
+Small right pleural effusion with minimal atelectasis at the right lung base.
+Gastroduodenal wall thickening possibly due to mild gastritis
+No pancreatitis or cholecystitis.
+Impression:
+Multiple small right hepatic cysts.
+Small right pleural effusion with mild compressive atelectasis at the right lung base.
+Fatty infiltration of the liver.
+Very small left renal cortical cysts at the midpole and at the lower pole of the left kidney.
+Small volume of free fluid in the lower posterior pelvis.
+Gastroduodenal wall thickening suggestive of underlying gastritis in the upper abdomen near the midline and right upper quadrant.
+No pancreatitis.
+No cholecystitis.</pre></td><td><pre> - Multiple small hepatic cysts in the right hepatic lobe
+- Fatty infiltration of the liver
+- Small volume of free fluid in the lower posterior pelvis
+- Small right pleural effusion with minimal atelectasis at the right lung base
+- Gastroduodenal wall thickening suggestive of underlying gastritis
+- Very small cyst at the midpole of the left kidney
+- Very small cyst at the lower pole of the left kidney
+- Small right pleural effusion
+- Right and left lower pelvic phleboliths</pre></td></tr>
+<tr><td>Final</td><td>CT ABDOMEN &amp; PELVIS W/O IV C</td><td><pre>CT ABDOMEN &amp; PELVIS W/O IV C
+Procedure: CT of the abdomen and pelvis performed without IV contrast on August 15, 2025.  Examination performed with axial imaging and sagittal coronal reconstruction images.  Examination performed according to as low as reasonably achievable dose protocol.
+HISTORY: Left-sided flank pain for one day.
+FINDINGS:
+Normal heart size.
+No acute process seen in the liver, spleen, pancreas, and renal parenchyma.
+Left adrenal nodule likely represents an adenoma.  This is seen best on image 27, series 2 and measures 29.5 mm
+No right adrenal nodule identified.
+No abdominal aortic aneurysm or retroperitoneal hemorrhage
+Normal appendix is well seen.
+Small umbilical hernia contains only fat.
+Small periumbilical ventral hernia also contains only fat.
+Multilevel degenerative disc disease throughout the lumbar spine.
+Chronic bilateral L5 pars defects with chronic grade 1 anterolisthesis of L5 on S1.
+Neural foraminal stenoses noted throughout the lumbar spine with endplate and facet hypertrophic changes.
+Postoperative changes at the posterior sigmoid colon segment.  Small cyst at the upper pole of the left kidney.
+Small cyst at the midpole of the left kidney.
+Osteoarthritis at the glenohumeral joints, right greater than left.
+No renal, ureteral, or bladder stone.
+No renal obstruction.
+IMPRESSION:
+No renal, ureteral, or bladder stone.
+No hydronephrosis or perinephric stranding.
+Small left renal cortical cysts
+Left adrenal nodule likely represents an adenoma.
+Cholecystectomy.
+Normal appendix.
+Postoperative changes at the distal sigmoid colon segment with end-to-end anastomosis identified.
+Osteoarthritis at the right and left hip joint, right greater than left and multilevel degenerative disc disease throughout the lumbar spine with endplate and facet hypertrophic changes and associated neural foraminal stenoses.
+Chronic bilateral L5 pars defects with chronic grade 1 anterolisthesis of L5 on S1.</pre></td><td><pre> - Left adrenal nodule likely represents an adenoma (measures 29.5 mm)
+- Small left renal cortical cysts
+- Cholecystectomy
+- Postoperative changes at the distal sigmoid colon segment with end-to-end anastomosis identified
+- Osteoarthritis at the right and left hip joint, right greater than left
+- Multilevel degenerative disc disease throughout the lumbar spine with endplate and facet hypertrophic changes and associated neural foraminal stenoses
+- Chronic bilateral L5 pars defects with chronic grade 1 anterolisthesis of L5 on S1</pre></td></tr>
+<tr><td>Final</td><td>XRAY KNEE L</td><td><pre>XRAY KNEE L
+Procedure: X-ray evaluation of the left knee performed on August 15, 2025.  3 images.
+HISTORY: Pain and swelling.  Fall several weeks prior.  Unable to bear weight
+FINDINGS:
+Left total knee arthroplasty with anatomic alignment.
+Moderate to large left knee joint effusion.
+No acute fracture.
+No acute dislocation.
+No foreign body.
+IMPRESSION:
+Moderate to large left knee joint effusion.
+Left total knee arthroplasty with intact components
+No acute fracture or dislocation.
+No lytic or blastic lesion.
+No osteomyelitis.</pre></td><td><pre> Moderate to large left knee joint effusion</pre></td></tr>
+<tr><td>Final</td><td>CT HEAD</td><td><pre>CT HEAD
+Procedure: CT brain performed without IV contrast on August 15, 2025.  Examination performed with 5 mm axial imaging.  Sagittal coronal reconstruction images performed.
+HISTORY: Fall.  Dizziness.
+FINDINGS:
+Mild generalized brain volume loss with preserved gray-white matter differentiation.
+No acute intracranial hemorrhage, mass, infarct, or edema.
+Clear paranasal sinuses and clear mastoid air cells.
+No fracture or foreign body.
+IMPRESSION:
+No acute process seen in the brain.
+Mild generalized brain volume loss consistent with age.
+No acute hemorrhage, mass, infarct, or edema.</pre></td><td><pre> Mild generalized brain volume loss consistent with age</pre></td></tr>
+<tr><td>Final</td><td>CT ABDOMEN &amp; PELVIS With IV Contrast</td><td><pre>CT ABDOMEN &amp; PELVIS With IV Contrast
+TECHNIQUE:
+Multidetector CT of the abdomen and pelvis was performed following the administration of 100 cc&#x27;s IV contrast. Images were obtained from the diaphragm to the pubic symphysis in axial plane with multiplanar reconstructions.
+COMPARISON:
+None
+FINDINGS:
+Visualized lung bases:
+The visualized heart is normal in size without pericardial effusion.  No focal consolidation or pleural effusions.
+Liver:
+Normal in size.  Ill-defined hypoattenuation along the falciform ligament is likely focal fat.  No suspicious focal lesion.
+Gallbladder and Biliary Tree:
+The gallbladder appears normal.  No radiodense gallstones. No biliary tract dilatation.
+Pancreas:
+The pancreas enhances normally without evidence of masses, calcifications, or ductal dilatation.
+Spleen:
+No splenomegaly or focal splenic lesions.
+Adrenal Glands:
+No evidence of adrenal nodule.
+Kidneys and Ureters:
+The kidneys enhance symmetrically without evidence of solid lesion or renal stones.  No hydronephrosis.
+GI Tract:
+The stomach is unremarkable. Small and large bowel loops are nondilated.  Hyperdense material within portions of the small bowel is likely ingested material.  There is submucosal fatty infiltration within portions of the colon, particularly the transverse and descending colon.  Normal appendix.
+Lymph Nodes:
+No abnormally enlarged lymph nodes.
+Vasculature:
+The aorta is normal in caliber.
+Peritoneum and Mesentery:
+No free fluid or free air.
+Urinary Bladder:
+The urinary bladder appears normal.
+Pelvic organs:
+Retroverted uterus which appears within normal limits for premenopausal status.  3.1 cm cystic lesion in the right ovary.  Unremarkable left ovary.
+Bones/Soft tissues: No acute abnormality.  Nonaggressive appearing subcentimeter sclerotic lesions in bilateral iliac bones.
+IMPRESSION:
+1.  No acute abdominopelvic findings.  Normal appendix.  Nondilated bowel loops without evidence of inflammatory changes.
+2.  Submucosal fatty infiltration of portions of the colon which can be seen with chronic processes such as inflammatory bowel disease.
+3.  No renal stone or hydronephrosis.
+4.  3.1 cm right ovarian cyst.</pre></td><td><pre> - 3.1 cm cyst in the right ovary</pre></td></tr>
+<tr><td>Final</td><td>CT ABDOMEN &amp; PELVIS With IV Contrast</td><td><pre>CT ABDOMEN &amp; PELVIS With IV Contrast
+Procedure: CT of the abdomen and pelvis performed with IV contrast on August 15, 2025.  Examination performed with 5 mm axial imaging and sagittal and coronal reconstruction images.  Examination performed according to as low as reasonably achievable dose protocol.  Patient was administered 100 cc of Optiray 350 contrast IV without complication.
+HISTORY: Left lower quadrant pain.
+COMPARISON: None.
+FINDINGS:
+Acute diverticulitis involving the descending colon segment in the left lower quadrant.
+Small right hepatic cyst.
+Fatty infiltration of the liver.
+Accessory splenule in the left upper quadrant.
+No acute process seen in the gallbladder, pancreas, adrenal glands, and kidneys.
+A normal appendix is well seen.
+No free air.
+No abscess.
+Small sized hiatal hernia.
+IMPRESSION:
+Acute diverticulitis in the left lower quadrant.
+No abscess formation.
+No pneumatosis or free air.
+Fatty infiltration of the liver.
+Small right hepatic cyst.
+Very small sized hiatal hernia.
+Mild diverticulosis throughout the colon, left greater than right.
+Normal appendix is well seen.</pre></td><td><pre> Acute diverticulitis involving the descending colon segment in the left lower quadrant
+Small right hepatic cyst
+Fatty infiltration of the liver
+Accessory splenule in the left upper quadrant</pre></td></tr>
+<tr><td>Final</td><td>CT ABDOMEN &amp; PELVIS With IV Contrast</td><td><pre>CT ABDOMEN &amp; PELVIS With IV Contrast
+Procedure: CT of the abdomen and pelvis performed with IV contrast on August 15, 2025.  Examination performed with 5 mm axial imaging and sagittal and coronal reconstruction images.  Examination performed according to as low as reasonably achievable dose protocol.  Patient was administered 100 cc of Omnipaque 300 contrast IV without complication.
+HISTORY: Abdominal pain.  Vomiting for 4 days.
+FINDINGS:
+Normal heart size.
+Fatty infiltration of the liver.
+No acute process seen in the spleen, pancreas, gallbladder, adrenal glands, and kidneys.
+Normal appendix is well seen.
+No acute process seen in the uterus, adnexal structures, and bladder.
+Multiple bilateral lower pelvic phleboliths
+Small midpole right renal cortical cyst.
+No free fluid or free air.
+No abscess or hematoma.
+No bowel or renal obstruction.
+Patent abdominal aorta with no features of aneurysm or dissection.
+Impression:
+Small follicular cysts in the right and left ovary.
+Normal appendix is well seen.
+Small midpole right renal cortical cyst.
+Fatty infiltration of the liver.
+No free fluid or free air.
+No abscess or hematoma.
+Multiple lower pelvic phleboliths.
+No bowel or renal obstruction.</pre></td><td><pre> - Small follicular cysts in the right and left ovary
+- Fatty infiltration of the liver
+- Small midpole right renal cortical cyst
+- Multiple bilateral lower pelvic phleboliths</pre></td></tr>
+<tr><td>Final</td><td>XRAY CHEST</td><td><pre>XRAY CHEST
+Procedure: Portable chest x-ray evaluation performed on August 15, 2025.  Single view.
+HISTORY: Chest pain.  Hypertension.
+FINDINGS:
+Normal heart size.
+No lobar consolidation or edema.
+No pleural effusion or pneumothorax.
+No fracture or foreign body.
+Slightly elevated right hemidiaphragm.
+No free air in the upper abdomen.
+Impression:
+No acute process seen in the chest.
+No lobar consolidation or edema.
+Slightly elevated right hemidiaphragm.</pre></td><td><pre> Slightly elevated right hemidiaphragm</pre></td></tr>
+<tr><td>Final</td><td>CT ABDOMEN &amp; PELVIS With IV Contrast</td><td><pre>CT ABDOMEN &amp; PELVIS With IV Contrast
+Procedure: CT of the abdomen and pelvis performed with IV contrast on August 15, 2025.  Examination performed with 5 mm axial imaging and sagittal and coronal reconstruction images.  Examination performed according to as low as reasonably achievable dose protocol.  Delayed imaging performed.
+Findings:
+Normal heart size.
+Trace volume of pericardial fluid.
+Small sized hiatal hernia.
+Fatty infiltration of the liver.
+No acute process seen in the spleen, gallbladder, pancreas, and adrenal glands.
+Small extrarenal pelvis noted on the right side.
+No renal, ureteral, or bladder stone.
+Mild acute diverticulitis involving the lower left colon with inflammatory stranding in the left lower quadrant.
+Bilateral adnexal clips
+Bilateral lower pelvic phleboliths.
+Trace free fluid in the lower posterior pelvis.
+No free air.
+No abscess or hematoma.
+Multilevel degenerative disc disease in the lumbar spine with endplate and facet hypertrophic changes.
+Small nonspecific right and left inguinal nodes.
+Delayed imaging through the kidneys shows no persistent filling defect in the proximal collecting systems.  Symmetric nephrograms.
+IMPRESSION:
+Mild acute diverticulitis involving the descending colon segment in the left lower quadrant.
+Bilateral adnexal clips.
+Normal appendix is well seen.
+Fatty infiltration of the liver.
+Small sized hiatal hernia.
+Trace volume of pericardial fluid.
+Extrarenal pelvis noted on the right and left side, right greater than left.
+Trace free fluid in the lower posterior pelvis.</pre></td><td><pre> - Mild acute diverticulitis involving the lower left colon
+- Fatty infiltration of the liver
+- Small sized hiatal hernia
+- Trace volume of pericardial fluid
+- Extrarenal pelvis noted on the right side (greater than left)
+- Trace free fluid in the lower posterior pelvis
+- Multilevel degenerative disc disease in the lumbar spine with endplate and facet hypertrophic changes
+- Small nonspecific right and left inguinal nodes</pre></td></tr>
+<tr><td>Final</td><td>CT HEAD</td><td><pre>CT HEAD
+Procedure: CT brain performed without IV contrast on August 15, 2025.  Examination performed with 5 mm axial imaging.  Sagittal coronal reconstruction images performed.
+HISTORY: Fall.  Dizziness.
+FINDINGS:
+Normal brain volume with preserved gray-white matter differentiation.
+No acute intracranial hemorrhage, mass, infarct, or edema.
+Clear paranasal sinuses and clear mastoid air cells.
+No fracture or foreign body.
+IMPRESSION:
+No acute process seen in the brain.
+No acute hemorrhage, mass, infarct, or edema.</pre></td><td><pre> No positive findings</pre></td></tr>
+<tr><td>Final</td><td>CT ABDOMEN &amp; PELVIS With IV Contrast</td><td><pre>CT ABDOMEN &amp; PELVIS With IV Contrast
+Procedure: CT of the abdomen and pelvis performed with IV contrast on August 15, 2025.  Examination performed with 5 mm axial imaging and sagittal and coronal reconstruction images.  Examination performed according to as low as reasonably achievable dose protocol.
+HISTORY: Left lower quadrant abdominal pain for one month.
+FINDINGS:
+Normal heart size.
+No lobar consolidation or edema.
+No acute process seen in the liver, gallbladder, spleen, pancreas, adrenal glands, and kidneys.
+Normal appendix is well seen.
+No bowel or renal obstruction.
+Small right and left inguinal hernias containing only fat.
+Bilateral lower pelvic phleboliths.
+No acute process seen in the bladder.
+No bowel or renal obstruction.
+No free fluid or free air.
+No abdominal aortic aneurysm or aortic dissection.
+No retroperitoneal adenopathy or hemorrhage.
+IMPRESSION:
+No acute process seen in the abdomen and pelvis
+Small umbilical hernia contains only fat.
+Small right and left inguinal hernias containing only fat.
+Bilateral lower pelvic phleboliths.
+Normal appendix is well seen.
+No free fluid or free air.
+No abscess or hematoma.</pre></td><td><pre> Bilateral lower pelvic phleboliths (vascular finding)</pre></td></tr>
+<tr><td>Final</td><td>CT Cervical Spine TRAUMA</td><td><pre>CT Cervical Spine TRAUMA
+Procedure: CT of the cervical spine and CT of the lumbar spine performed without IV contrast on August 15, 2025.  Examination is performed with axial imaging and sagittal and coronal reconstruction images.  Examination performed according to as low as reasonably achievable dose protocol.
+HISTORY: Trauma.  Motor vehicle accident.
+COMPARISON: None.
+FINDINGS:
+Anatomic alignment of the cervical vertebral bodies with no acute fracture or dislocation.
+Normal thickness of the prevertebral soft tissues.
+No lytic or blastic lesion.
+No foreign body.
+Anatomic alignment of the lumbar vertebral bodies with no acute fracture or dislocation.
+Small posterior lateral disc bulge components at the mid and lower lumbar spine levels contribute to mild bilateral neural foraminal stenoses.
+No chronic compression fracture deformity.
+Slight dextroconvex curve at the mid lumbar spine consistent with scoliosis.
+No acute foreign body.
+IMPRESSION:
+Intact cervical spine with no acute fracture or dislocation.
+Intact lumbar spine with no acute fracture or dislocation.
+Normal thickness of the prevertebral soft tissues.
+No apical pneumothorax.
+Mild dextroconvex curve at the mid lumbar spine.
+Mild bilateral neural foraminal stenoses in the mid and lower lumbar spine levels due to small posterior lateral disc bulge components.
+No acute foreign body.</pre></td><td><pre> Mild bilateral neural foraminal stenoses in the mid and lower lumbar spine levels due to small posterior lateral disc bulge components.</pre></td></tr>
+<tr><td>Final</td><td>CTA Chest</td><td><pre>CTA Chest
+Procedure: CT angiography of the chest performed with IV contrast on August 15, 2025.  Examination performed with 1.25 mm axial imaging.  Examination performed according to as low as reasonably achievable dose protocol.
+HISTORY: Shortness of breath.  Sudden onset symptoms.  Right-sided flank pain.  Headache.  Dizziness.
+FINDINGS:
+Normal heart size.
+No thoracic aortic aneurysm or dissection.
+No pulmonary embolus.
+Minimal atelectasis at the lung bases.
+No pleural effusion.
+No pneumothorax.
+No endobronchial lesion.
+Right middle lobe calcified granuloma.
+Minimal atelectasis at the lung bases.
+IMPRESSION:
+No thoracic aortic aneurysm or dissection.
+No pulmonary embolus.
+Normal heart size with no pericardial effusion.
+No mediastinal or hilar adenopathy.
+Right middle lobe calcified granuloma.</pre></td><td><pre> Right middle lobe calcified granuloma</pre></td></tr>
+<tr><td>Final</td><td>XRAY CHEST</td><td><pre>XRAY CHEST
+Procedure: X-ray evaluation of the chest performed on August 15, 2025.  Single view.  Portable technique.
+HISTORY: Nausea.  Abdominal pain for 3 to 4 days.  Chest pain.
+FINDINGS:
+Normal heart size
+No lobar consolidation or edema.
+No pleural effusion or pneumothorax.
+No fracture or foreign body.
+Slight dextroconvex curve at the mid thoracic spine.
+Slight levoconvex curvature at the thoracolumbar junction.
+No free air in the upper.
+IMPRESSION:
+No acute process seen in the chest.
+No lobar consolidation or edema.
+Mild thoracic and lumbar spine scoliosis.</pre></td><td><pre> Mild thoracic and lumbar spine scoliosis</pre></td></tr>
+<tr><td>Final</td><td>CT ABDOMEN &amp; PELVIS With IV Contrast</td><td><pre>CT ABDOMEN &amp; PELVIS With IV Contrast
+TECHNIQUE:
+Multidetector CT of the abdomen and pelvis was performed following the administration of 100 cc&#x27;s IV contrast. Images were obtained from the diaphragm to the pubic symphysis in axial plane with multiplanar reconstructions.
+COMPARISON:
+None
+FINDINGS:
+Visualized lung bases:
+The visualized heart is normal in size without pericardial effusion.  No focal consolidation or pleural effusions.  Mild right greater than left basilar linear atelectasis versus scarring.
+Liver:
+Normal in size without focal hepatic lesion.
+Gallbladder and Biliary Tree:
+The gallbladder is distended with areas of mild wall thickening and mild surrounding fat stranding at the fundus (series 2: 42 and series 301 image 27).  No radiodense gallstones. No biliary tract dilatation.
+Pancreas:
+The pancreas enhances normally without evidence of masses, calcifications, or ductal dilatation.
+Spleen:
+No splenomegaly or focal splenic lesions.
+Adrenal Glands:
+No evidence of adrenal nodule.
+Kidneys and Ureters:
+The kidneys enhance symmetrically without evidence of solid lesion or renal stones.  No hydronephrosis.
+GI Tract:
+Small hiatal hernia. Small and large bowel loops are nondilated.  The appendix is not definitively seen.  Mild colonic diverticulosis.
+Lymph Nodes:
+No abnormally enlarged lymph nodes.
+Vasculature:
+The aorta is normal in caliber.
+Peritoneum and Mesentery:
+No free fluid or free air.
+Urinary Bladder:
+The urinary bladder is partially decompressed.
+Pelvic organs:
+Unremarkable without evidence of mass.  Central calcification within the prostate.
+Bones/Soft tissues:
+No acute osseous abnormality.
+IMPRESSION:
+1.  Findings concerning for acute cholecystitis given a distended gallbladder demonstrating mild wall thickening and pericholecystic stranding at the gallbladder fundus however no radiodense gallstones are seen.  Recommend further evaluation with right upper quadrant ultrasound to evaluate for nonradiodense stones, gallbladder inflammatory changes, and a sonographic Murphy sign.
+2.  Small hiatal hernia.
+3.  Mild colonic diverticulosis.</pre></td><td><pre> 1. Findings concerning for acute cholecystitis
+2. Small hiatal hernia
+3. Mild colonic diverticulosis</pre></td></tr>
+<tr><td>Final</td><td>XRAY FOREARM R</td><td><pre>XRAY FOREARM R
+Procedure: X-ray evaluation of the right forearm performed on August 15, 2025.  2 views.
+History: Punched a window with laceration to the forearm.
+FINDINGS:
+Soft tissue lacerations identified adjacent to the distal diaphysis of the right ulna and soft tissue laceration noted adjacent to the distal metaphysis of the right ulna.  Soft tissue lacerations noted along the dorsal and volar aspect of the distal right forearm.
+No acute fracture.
+No acute dislocation.
+No foreign body.
+IMPRESSION:
+No acute fracture.
+No acute dislocation.
+Prominent soft tissues lacerations adjacent to the distal right ulna at the volar and dorsal aspect of the right forearm.
+No foreign body.</pre></td><td><pre> Prominent soft tissue lacerations adjacent to the distal right ulna at the volar and dorsal aspect of the right forearm</pre></td></tr>
+<tr><td>Final</td><td>US RLE VEN</td><td><pre>US RLE VEN
+Procedure: Venous duplex ultrasound evaluation of the right lower extremity performed on August 15, 2025.  Color-flow imaging performed.
+HISTORY: Knee pain.
+FINDINGS:
+Normal color flow imaging.  Normal venous compression and normal waveform augmentation.  No DVT identified in the right lower extremity.
+Small volume of fluid identified along the lateral margin of the right knee measures 1.6 x 1.6 x 0.6 cm.
+IMPRESSION:
+No DVT in the right lower extremity.
+Small volume of fluid noted along the lateral margin of the knee.</pre></td><td><pre> Small volume of fluid along the lateral margin of the right knee</pre></td></tr>
+<tr><td>Final</td><td>XRAY THORACIC SPINE</td><td><pre>XRAY THORACIC SPINE
+Procedure: X-ray evaluation of the thoracic spine performed on August 15, 2025.  5 images.
+HISTORY: Upper back pain.  Lifting injury.
+FINDINGS:
+Slight levoconvex curve at the mid thoracic spine.
+No lytic or blastic lesion.
+No foreign body.
+No acute fracture or dislocation.
+No chronic compression fracture deformity.
+IMPRESSION:
+No acute fracture.
+No acute dislocation.
+Slight levoconvex curve at the mid thoracic spine.
+No features of discitis.
+No acute foreign body.</pre></td><td><pre> Slight levoconvex curve at the mid thoracic spine</pre></td></tr>
+<tr><td>Preliminary</td><td>CT Cervical Spine TRAUMA</td><td><pre>CT Cervical Spine TRAUMA
+Anatomic alignment of the cervical vertebral bodies with no acute fracture or dislocation.
+Moderate degenerative disc disease at the C3-4 level with associated disc height reduction and endplate hypertrophic changes.
+Moderate degenerative disc disease at the C6-C7 level with associated endplate hypertrophic changes.
+Endplate hypertrophic changes contribute to mild-to-moderate bilateral neural foraminal stenoses at the C3-4 level.
+Intact anterior fixation plate extending from C4 to C6.
+Prior C4-5 and prior C5-6 fusion.
+Normal thickness of the prevertebral soft tissues.
+No apical pneumothorax.
+Right shoulder arthroplasty.
+Slight dextroconvex curve at the mid cervical spine.</pre></td><td><pre> 1. Moderate degenerative disc disease at C3-4 level with associated disc height reduction and endplate hypertrophic changes.
+2. Endplate hypertrophic changes contribute to mild-to-moderate bilateral neural foraminal stenoses at the C3-4 level.
+3. Slight dextroconvex curve at mid cervical spine.</pre></td></tr>
+<tr><td>Final</td><td>CTA CHEST - PE</td><td><pre>CTA CHEST - PE
+Procedure: CT angiography of the chest performed with IV contrast on August 15, 2025.  Examination performed with 3 mm axial imaging and sagittal and coronal reconstruction images.  Examination performed according to as low as reasonably achievable dose protocol.  Patient was administered 100 cc of Omnipaque 350 contrast IV without complication.
+HISTORY: Shortness of breath.  Productive cough.  Prostate cancer.
+FINDINGS:
+No thoracic aortic aneurysm or dissection.
+Aberrant right subclavian artery.
+Right upper lobe airspace consolidation consistent with pneumonia.
+Small bands of scar versus atelectasis at the lung bases.
+No pleural effusion.
+No pneumothorax.
+Small right hilar nodes.
+Small sized hiatal hernia.
+Left lower lobe calcified granulomas.
+Multilevel degenerative disc disease throughout the lumbar spine with endplate and facet hypertrophic changes.
+No free fluid or free air in the upper abdomen.
+No pulmonary embolus.
+IMPRESSION:
+Right upper lobe pneumonia.
+Emphysematous changes in the lungs with multiple small subpleural cysts in the right and left upper lobe.
+Minimal atelectasis at the lung bases.
+No thoracic aortic aneurysm or dissection.
+No pulmonary embolus
+Aberrant right subclavian artery.</pre></td><td><pre> 1. Right upper lobe airspace consolidation consistent with pneumonia
+2. Aberrant right subclavian artery
+3. Multilevel degenerative disc disease throughout the lumbar spine with endplate and facet hypertrophic changes (pathological finding)
+4. Left lower lobe calcified granulomas (pathological finding)</pre></td></tr>
+<tr><td>Final</td><td>CT FACIAL BONES</td><td><pre>CT FACIAL BONES
+Procedure:  Routine non-enhanced facial bones CT performed with axial images. Coronal and sagittal reformatted images acquired.  Exam performed as per ALARA dose protocol.
+Comparison: Facial bone radiographs performed same day.
+Findings:
+No acute fracture or dislocation.
+Streak artifact from dental amalgam partially limits evaluation at the level of the teeth.
+The orbits are within normal limits; no postseptal hemorrhage.  Status post bilateral lens replacement.
+No radiopaque foreign body.
+Clear paranasal sinuses and mastoid air cells.
+Rightward deviation of the bony nasal septum.
+Bilateral carotid artery calcifications are present
+IMPRESSION:
+No acute maxillofacial fracture.  No evidence of orbital injury.</pre></td><td><pre> Rightward deviation of the bony nasal septum, Bilateral carotid artery calcifications</pre></td></tr>
+<tr><td>Final</td><td>CT HEAD</td><td><pre>CT HEAD
+Procedure: Routine non-enhanced brain CT performed with axial images acquired from skull base to vertex. CT scan performed according to ALARA(as low as reasonably achievable)dose protocol.
+Comparison:None.
+Findings:
+There is no evidence of acute territorial infarct.
+No mass effect, midline shift,or intracranial hemorrhage is seen.
+Ventricular volumes are normal for age.
+Cortical sulci and gray-white junctions are unremarkable.  There is cerebral and cerebellar volume loss, within normal limits for age.
+No acute calvarial fracture is seen.
+Visualized paranasal sinuses and mastoid air cells are clear.
+IMPRESSION:
+No evidence of acute intracranial abnormality.</pre></td><td><pre> Cerebral and cerebellar volume loss, within normal limits for age</pre></td></tr>
+<tr><td>Final</td><td>CT CERVICAL SPINE</td><td><pre>CT CERVICAL SPINE
+Procedure:Routine cervical spine CT performed with axial 2.5 mm sections followed by coronal and sagittal reformats. Exam performed as per ALARA(as low as reasonably achievable)dose protocol.
+Comparison: Cervical spine radiographs performed same day.
+Findings:
+Status post C3-C5 anterior cervical fusion with interbody disc spacers.  Hardware is intact.
+No evidence of traumatic malalignment or acute cervical spine fracture.
+No facet malalignment.  There is multilevel facet joint hypertrophy, worst from C3-C5
+There is multilevel degenerative disc disease with varying degrees of neuroforaminal narrowing.  No CT evidence of severe spinal canal narrowing however this is better evaluated with MRI.
+Grade 1 anterolisthesis of C7 on T1, T1 on T2, and T2 on T3.  This is likely due to facet joint hypertrophy.
+No prevertebral soft tissue swelling.
+No soft tissue gas or radio-opaque foreign bodies.
+IMPRESSION:
+1.  No acute fracture or traumatic malalignment.  C3-C5 anterior cervical fusion without evidence of acute complication.
+2.  Multilevel degenerative changes with varying degrees of neuroforaminal narrowing which may be further evaluated with MRI if clinically indicated.  No CT evidence of severe spinal canal narrowing.</pre></td><td><pre> 1. Multilevel facet joint hypertrophy, worst from C3-C5
+2. Multilevel degenerative disc disease with varying degrees of neuroforaminal narrowing
+3. Grade 1 anterolisthesis of C7 on T1, T1 on T2, and T2 on T3</pre></td></tr>
+<tr><td>Final</td><td>CT LUMBAR SPINE</td><td><pre>CT LUMBAR SPINE
+Procedure: CT lumbar spine performed without IV contrast on August 15, 2025.  Examination performed with 2.5 mm axial imaging and sagittal coronal reconstruction images.  Examination performed according to as low as reasonably achievable dose protocol.
+FINDINGS:
+No acute fracture.
+No acute dislocation.
+Schmorl&#x27;s node formation noted along the superior endplate of L1.
+Mild chronic retrolisthesis of L1 on L2.
+Mild chronic grade 1 anterolisthesis of L4 on L5.
+Small posterior lateral disc bulge components contribute to bilateral neural foraminal stenoses throughout the mid and lower lumbar spine levels.
+No chronic compression fracture deformity.
+No lytic or blastic lesion.
+Vacuum type changes noted at the L4-5 level.
+Slight slight levoconvex curve at the thoracolumbar junction.
+Impression:
+No acute fracture.
+No acute dislocation.
+Mild degenerative disc disease throughout the lumbar spine with mild chronic retrolisthesis of L1 on L2 and mild chronic grade 1 anterolisthesis of L4 on L5.
+Neural foraminal stenoses are noted throughout the mid and lower lumbar spine levels due to small posterior lateral disc bulge components.</pre></td><td><pre> - Schmorl&#x27;s node formation along the superior endplate of L1
+- Mild chronic retrolisthesis of L1 on L2
+- Mild chronic grade 1 anterolisthesis of L4 on L5
+- Small posterior lateral disc bulge components contribute to bilateral neural foraminal stenoses throughout the mid and lower lumbar spine levels
+- Vacuum type changes noted at the L4-5 level</pre></td></tr>
+<tr><td>Final</td><td>CT THORACIC SPINE</td><td><pre>CT THORACIC SPINE
+Procedure: CT thoracic spine performed without IV contrast on August 15, 2025.  Examination performed with 2.5 mm axial imaging and sagittal coronal reconstruction images.  Examination performed according to as low as reasonably achievable dose protocol.
+FINDINGS:
+No acute fracture.
+No acute dislocation.
+Chronic grade 1 anterolisthesis of T1 on T2 and T2 on T3 and T3 on T4
+Mild to moderate degenerative disc disease throughout the thoracic spine.
+No lytic or blastic lesion.
+IMPRESSION:
+No acute thoracic spine fracture or dislocation.
+No chronic compression fracture deformity.
+Mild chronic grade 1 anterolisthesis of T1 on T2, T2 on T3, and T3 on T4.
+Mild to moderate degenerative disc disease throughout the thoracic spine.</pre></td><td><pre> Chronic grade 1 anterolisthesis of T1 on T2, T2 on T3, and T3 on T4
+Mild to moderate degenerative disc disease throughout the thoracic spine</pre></td></tr>
+<tr><td>Final</td><td>CT CERVICAL SPINE</td><td><pre>CT CERVICAL SPINE
+Procedure: CT cervical spine performed without IV contrast on August 15, 2025.  Examination performed with 2.5 mm axial imaging and sagittal coronal reconstruction images.  Examination performed according to as low as reasonably achievable dose protocol.
+FINDINGS:
+Anatomic alignment of the cervical vertebral bodies with no acute fracture or dislocation.
+Mild to moderate degenerative disc disease throughout the cervical spine with mild chronic grade 1 anterolisthesis of C7 on T1.
+Chronic grade 1 anterolisthesis of T1 on T2 and T2 on T3.
+Normal thickness of the prevertebral soft tissues.
+Endplate and facet hypertrophic changes contribute to bilateral neural foraminal stenoses throughout the cervical spine.
+Normal thickness of the prevertebral soft tissues.
+IMPRESSION:
+No acute cervical spine fracture.
+No acute dislocation.
+No apical pneumothorax.</pre></td><td><pre> Bilateral neural foraminal stenoses throughout the cervical spine</pre></td></tr>
+<tr><td>Final</td><td>CT FACIAL BONES</td><td><pre>CT FACIAL BONES
+Procedure: CT facial bones performed without IV contrast on August 15, 2025.  Axial imaging performed with sagittal and coronal reconstruction images.  Examination performed according to as low as reasonably achievable dose protocol.
+HISTORY: Fall.  Trauma.  Pain.
+FINDINGS:
+Moderate size right anterior frontal scalp hematoma with extension of the hematoma across the midline.
+Soft tissue swelling and hematoma noted overlying the nasal ridge at the midline and there is soft tissue swelling overlying the right nasal bone.
+Minimal mucosal thickening in the ethmoid air cells.
+No acute facial bone fracture or dislocation.
+Intact globes.
+Intact mandible.
+IMPRESSION:
+No acute facial bone fracture or dislocation.
+Intact globes
+Intact mandible.
+Moderate size right anterior frontal scalp hematoma.</pre></td><td><pre> Moderate size right anterior frontal scalp hematoma</pre></td></tr>
+<tr><td>Final</td><td>CT HEAD</td><td><pre>CT HEAD
+Procedure: CT brain performed without IV contrast on August 15, 2025.  Examination performed with 5 mm axial imaging.  Examination performed according to as low as reasonably achievable dose protocol.
+FINDINGS:
+Mild to moderate generalized brain volume loss
+Mild chronic small vessel ischemic type changes in the white matter.
+Moderate sized right anterior frontal scalp hematoma.
+Soft tissue swelling noted overlying the nasal bone on the right side and soft tissue swelling and edema with hematoma noted overlying the nasal ridge at the midline.
+No skull fracture.
+Mild mucosal thickening in the paranasal sinuses
+Impression:
+Mild to moderate generalized brain volume loss.
+No acute intracranial hemorrhage, mass, infarct, or edema.
+Moderate size right anterior frontal scalp hematoma extends across the midline to the left side.
+No skull fracture.
+Soft tissue swelling noted overlying the nasal ridge at the midline and overlying the right nasal bone.
+No acute foreign body.</pre></td><td><pre> 1. Mild to moderate generalized brain volume loss
+2. Mild chronic small vessel ischemic type changes in the white matter
+3. Moderate sized right anterior frontal scalp hematoma
+4. Soft tissue swelling overlying the nasal bone on the right side
+5. Soft tissue swelling and edema with hematoma overlying the nasal ridge at the midline
+6. Mild mucosal thickening in the paranasal sinuses
+7. Moderate size right anterior frontal scalp hematoma extends across the midline to the left side (this is a continuation of finding 3)</pre></td></tr>
+<tr><td>Final</td><td>CT ABDOMEN &amp; PELVIS W/O IV C</td><td><pre>CT ABDOMEN &amp; PELVIS W/O IV C
+Procedure: CT of the abdomen and pelvis performed without IV contrast on August 15, 2025.  Examination performed with 3 mm axial imaging.  2 mm sagittal and coronal reconstruction images.  Examination performed according to as low as reasonably achievable dose protocol.
+HISTORY: Abdominal pain.  Nausea and vomiting.
+FINDINGS:
+Peritoneal dialysis catheter located in the anterior pelvis
+Bilateral lower pelvic phleboliths.
+Moderate volume of calcified plaque along the abdominal aorta and common iliac arteries with moderate to severe stenosis at the left common iliac artery and moderate to severe stenosis at the right common iliac artery.
+Free air identified in the peritoneal cavity likely due to the peritoneal dialysis catheter.
+Clear lung bases.
+The heart is normal in size with no pericardial effusion.
+Small cyst at the midpole of the right kidney.
+No bowel or renal obstruction.
+No free fluid or free air.
+No abscess or hematoma.
+Normal appendix is well seen.
+Mild enlarged prostate gland.
+Bilateral lower pelvic phleboliths.
+Prominent subchondral cyst formation noted along the superior and anterior articular margins of the right humeral head likely related to underlying osteoarthritis.
+Subchondral cyst formation also noted along the superior aspect of the right acetabulum.
+Levoconvex curvature at the thoracolumbar junction consistent with scoliosis.
+1 mm calcification at the upper pole the right kidney seen best on image 77, series 202 is nonobstructive.
+IMPRESSION:
+Free air in the peritoneal cavity likely due to the peritoneal dialysis catheter.
+Peritoneal dialysis catheter noted in the anterior pelvis
+No bowel or renal obstruction.
+No free fluid or free air.
+No renal obstruction.
+Small cyst at the upper pole of the right kidney.
+Nonobstructive right nephrolithiasis.
+Mild chronic bilateral renal cortical volume loss.
+Cholelithiasis.
+Significant volume of calcified plaque throughout the arterial vasculature.
+Enlarged prostate gland.
+Significant osteoarthritis at the right hip joint with prominent subchondral cyst formation.</pre></td><td><pre> 1. Free air in the peritoneal cavity likely due to the peritoneal dialysis catheter
+2. Moderate volume of calcified plaque along the abdominal aorta and common iliac arteries with moderate to severe stenosis at the left common iliac artery and moderate to severe stenosis at the right common iliac artery
+3. Small cyst at the upper pole of the right kidney
+4. Nonobstructive right nephrolithiasis (kidney stones)
+5. Mild chronic bilateral renal cortical volume loss
+6. Cholelithiasis (gallstones)
+7. Significant volume of calcified plaque throughout the arterial vasculature
+8. Enlarged prostate gland
+9. Significant osteoarthritis at the right hip joint with prominent subchondral cyst formation
+10. Levoconvex curvature at the thoracolumbar junction consistent with scoliosis</pre></td></tr>
+<tr><td>Final</td><td>CT ABDOMEN &amp; PELVIS With IV Contrast</td><td><pre>CT ABDOMEN &amp; PELVIS With IV Contrast
+Procedure: CT of the abdomen and pelvis performed without IV contrast on August 15, 2025.  Examination performed with axial imaging and sagittal and coronal reconstruction images.  Examination performed according to as low as reasonably achievable dose protocol.
+FINDINGS:
+Normal heart size.
+No pericardial effusion.
+Fatty infiltration of the liver.
+Small cyst in the posterior aspect of the right hepatic lobe seen best on image 38, series 2.
+No acute process seen in the spleen, pancreas, gallbladder, adrenal glands, and kidneys.
+Patent abdominal aorta with no aneurysm or dissection.
+Mild constipation throughout the colon.
+Bilateral lower pelvic phleboliths.
+Mild degenerative disc disease throughout the lumbar spine and lower thoracic spine.
+Hysterectomy.
+Lower pelvic phleboliths.
+Mild bilateral neural foraminal narrowing at the mid and lower lumbar spine levels due to small posterior lateral disc bulge components.
+No free fluid or free air.
+No abscess or hematoma.
+Impression:
+Mild constipation throughout the colon.
+Hysterectomy with multiple lower pelvic phleboliths.
+No free air, abscess, or hematoma.
+Very small right hepatic cyst.
+No cholecystitis or pancreatitis
+No free fluid.
+No conclusive features of enteritis or colitis.</pre></td><td><pre> - Fatty infiltration of the liver
+- Small cyst in the posterior aspect of the right hepatic lobe
+- Mild constipation throughout the colon
+- Multiple lower pelvic phleboliths
+- Mild bilateral neural foraminal narrowing at the mid and lower lumbar spine levels due to small posterior lateral disc bulge components
+- Very small right hepatic cyst</pre></td></tr>
+<tr><td>Final</td><td>CT FACIAL BONES</td><td><pre>CT FACIAL BONES
+Procedure: CT of the facial bones performed without IV contrast on August 15, 2025.  Examination performed with axial imaging and sagittal and coronal reconstruction images.  Examination performed according to as low as reasonably achievable dose protocol.
+FINDINGS:
+Mild left anterior face soft tissue swelling and mild to moderate left periorbital soft tissue swelling consistent with posttraumatic edema primarily noted overlying the left inferior orbital rim.
+Mild soft tissue swelling also noted overlying the left nasal bone consistent with posttraumatic edema.
+Intact globes.
+Very slight depressed contour to the anterior nasal bone at the midline seen best on image 46, series 2 could reflect a remote injury.
+No acute facial bone fracture.
+No acute dislocation.
+Intact globes.
+Intact mandible.
+Intact right and left TMJ.
+IMPRESSION:
+Left anterior face and left periorbital soft tissue swelling consistent with posttraumatic edema.
+No acute facial bone fracture.
+No acute dislocation.
+Intact globes
+Intact mandible.
+No foreign body.</pre></td><td><pre> - Mild left anterior face soft tissue swelling
+- Mild to moderate left periorbital soft tissue swelling
+- Very slight depressed contour to the anterior nasal bone at the midline (potential remote injury)</pre></td></tr>
+<tr><td>Final</td><td>CT HEAD</td><td><pre>CT HEAD
+Procedure: CT brain performed without IV contrast on August 15, 2025.  Axial imaging performed.  Examination performed according to as low as reasonably achievable dose protocol.
+FINDINGS:
+Normal brain volume with preserved gray-white matter differentiation.
+No acute intracranial hemorrhage, mass, infarct, or edema.
+Minimal mucosal thickening in the ethmoid air cells.
+Clear mastoid air cells.
+No fracture or foreign body.
+IMPRESSION:
+No acute process seen in the brain.
+No acute intracranial hemorrhage, mass, infarct, or edema.
+Minimal mucosal thickening in the ethmoid air cells</pre></td><td><pre> Minimal mucosal thickening in the ethmoid air cells</pre></td></tr>
+<tr><td>Final</td><td>CT ABDOMEN &amp; PELVIS With IV Contrast</td><td><pre>CT ABDOMEN &amp; PELVIS With IV Contrast
+Procedure: CT of the abdomen and pelvis performed with IV contrast on August 15, 2025.  Axial imaging performed.  Sagittal and coronal reconstruction images performed.  Examination performed according to as low as reasonably achievable dose protocol.
+HISTORY: Right lower quadrant abdominal pain for 2 months.
+FINDINGS:
+Mild prominence of the heart size.
+Trace volume of pericardial fluid.
+Postoperative changes to the stomach.
+Left nephrectomy.
+Cholecystectomy.
+No acute process seen in the liver, pancreas, adrenal glands, and right kidney.
+Normal appendix is well seen.
+Bilateral lower pelvic phleboliths.
+Hysterectomy.
+Impression:
+Cholecystectomy.
+Left nephrectomy.
+Hysterectomy.
+Normal appendix is well seen.
+No acute process seen in the right lower quadrant.
+Postoperative changes to the stomach.
+No bowel or renal obstruction.
+No free fluid or free air.
+No abscess or hematoma.</pre></td><td><pre> Cholecystectomy (surgical removal of gallbladder)
+Left nephrectomy (surgical removal of left kidney)
+Hysterectomy (surgical removal of uterus)</pre></td></tr>
+<tr><td>Final</td><td>XRAY CERVICAL SPINE</td><td><pre>XRAY CERVICAL SPINE
+Procedure: X-ray evaluation of the cervical spine performed on August 15, 2025.  5 images
+HISTORY: Trauma.  Hit by a bus yesterday.
+FINDINGS:
+Straightened alignment of the cervical vertebral bodies with no acute fracture or dislocation.
+Moderate degenerative disc disease at the C3-4, C5-6, and C6-7 levels.
+Disc height reduction noted at these levels along with endplate hypertrophic changes.
+No acute fracture.
+No acute dislocation.
+Normal thickness of the prevertebral soft tissues.
+No lytic or blastic lesion.
+Normal-sized the sella.
+Neural foraminal stenoses at the C3-4, C5-6, and C6-7 levels due to endplate and facet hypertrophic changes.
+IMPRESSION:
+No acute fracture.
+No acute dislocation.
+No chronic compression fracture deformity.
+No scoliosis.
+Moderate degenerative disc disease at the C3-4, C5-6, and C6-7 levels with associated significant bilateral neural foraminal stenoses due to endplate hypertrophic changes, right greater than left.</pre></td><td><pre> Moderate degenerative disc disease at the C3-4, C5-6, and C6-7 levels
+Neural foraminal stenoses at the C3-4, C5-6, and C6-7 levels due to endplate hypertrophic changes (right greater than left)</pre></td></tr>
+<tr><td>Final</td><td>XRAY ANKLE L</td><td><pre>XRAY ANKLE L
+Procedure: X-ray evaluation of the left ankle performed on August 15, 2020 2025.  3 views.
+HISTORY: Left ankle pain.  Pain after injury.
+FINDINGS:
+No soft tissue swelling.
+No foreign body.
+No tibiotalar joint effusion.
+No fracture or dislocation.
+IMPRESSION:
+No acute fracture.
+No acute dislocation.
+No tibiotalar joint effusion.
+No soft tissue swelling.</pre></td><td><pre> No positive findings</pre></td></tr>
+<tr><td>Final</td><td>CT ABDOMEN &amp; PELVIS W/O IV C</td><td><pre>CT ABDOMEN &amp; PELVIS W/O IV C
+Procedure: CT of the abdomen and pelvis performed without IV contrast on August 15, 2025.  Axial imaging performed.  Sagittal and coronal reconstruction images performed.  Examination performed according to as low as reasonably achievable dose protocol.
+HISTORY: Left flank pain for 3 days.
+FINDINGS:
+Normal heart size.
+No pericardial effusion.
+Cholelithiasis.
+Moderate chronic right renal cortical volume loss.
+2 mm calcification in the proximal left ureter with associated early partial left renal obstruction with mild stranding around the left kidney.
+Right nephrolithiasis.
+Extrarenal pelvis noted on the right side.
+Stranding and wall thickening noted affecting the proximal right renal collecting system suggestive of underlying right side a UTI.
+No bladder wall thickening.
+Very small volume of fluid identified in the bladder lumen.
+Possible less than 1 mm calcification at the right UVJ suggested on image 83, series 2 with associated partial right renal obstruction.
+No abdominal aortic aneurysm or retroperitoneal hemorrhage.
+No cholecystitis or pancreatitis
+No bowel obstruction.
+Mild to moderate left colon and sigmoid colon diverticulosis.
+Degenerative disc disease in the lumbar spine with endplate and facet hypertrophic changes.
+Moderate osteoarthritis at the right and left hip joint.
+No free fluid or free air.
+No abscess or hematoma.
+IMPRESSION:
+Bilateral nephrolithiasis.
+Moderate chronic right renal cortical volume loss.
+Partial left renal obstruction due to a 2 mm stone in the proximal left ureter.
+Partial right renal obstruction due to a probable less than 1 mm calcification at the right UVJ.
+Mild fullness to the proximal right renal collecting system with associated wall thickening and stranding suggestive of underlying right side UTI.
+Cholelithiasis.
+No bowel obstruction.
+Mild to moderate left colon and sigmoid colon diverticulosis.
+Normal appendix is well seen.
+Degenerative disc disease throughout the lumbar spine with endplate and facet hypertrophic changes.</pre></td><td><pre> Bilateral nephrolithiasis
+Moderate chronic right renal cortical volume loss
+Partial left renal obstruction due to a 2 mm stone in the proximal left ureter
+Partial right renal obstruction due to a probable less than 1 mm calcification at the right UVJ
+Mild fullness to the proximal right renal collecting system with associated wall thickening and stranding suggestive of underlying right side UTI
+Cholelithiasis (gallstones)</pre></td></tr>
+<tr><td>Final</td><td>XRay SACRUM COCCYX</td><td><pre>XRay SACRUM COCCYX
+Procedure: X-ray evaluation of the sacrum and coccyx performed on August 15, 2025.  3 images.
+HISTORY: Low back pain after injury.
+FINDINGS:
+Intact sacrum and coccyx with no acute fracture or dislocation.
+Intact SI joints.
+No lytic or blastic lesion.
+Slight levoconvex curve at the lower lumbar spine with the apex at L4.
+No foreign body.
+Impression:
+Intact sacrum and coccyx with no acute fracture or dislocation.
+Intact SI joints
+No foreign body.</pre></td><td><pre> Slight levoconvex curve at the lower lumbar spine with the apex at L4</pre></td></tr>
+<tr><td>Final</td><td>XRAY FOOT L</td><td><pre>XRAY FOOT L
+Procedure: X-ray evaluation of the left foot performed on August 15, 2025.  3 views.
+HISTORY: Foot pain.
+FINDINGS:
+Intact left foot with no acute fracture or dislocation.
+No lytic or blastic lesion.
+No foreign body.
+Mild dorsal soft tissue swelling overlying the metatarsal bones.
+No erosion or features of osteomyelitis.
+No air in the soft tissues.
+IMPRESSION:
+No acute fracture.
+No acute dislocation.
+Mild dorsal soft tissue swelling overlying the metatarsal bones.</pre></td><td><pre> Mild dorsal soft tissue swelling overlying the metatarsal bones</pre></td></tr>
+<tr><td>Final</td><td>CT ABDOMEN &amp; PELVIS With IV Contrast</td><td><pre>CT ABDOMEN &amp; PELVIS With IV Contrast
+Procedure: CT of the abdomen and pelvis performed with IV contrast on August 15, 2025.  Axial imaging performed.  Sagittal and coronal reconstruction images performed.  Examination performed according to as low as reasonably achievable dose protocol.
+HISTORY: Upper abdominal pain.  Epigastric pain.
+FINDINGS:
+Normal heart size.
+No pericardial effusion.
+Fatty infiltration of the liver.
+Cholecystectomy.
+No acute process seen in the spleen, pancreas, adrenal glands, and right kidney.
+Small cyst at the upper pole and midpole of the left kidney.
+Degenerative disc disease in the lumbar spine with endplate and facet hypertrophic changes.
+No renal, ureter, or bladder stone.
+Mild osteoarthritis at the glenohumeral joints
+Mild enteritis and mild mesenteric adenitis.
+No bowel or renal obstruction.
+No free fluid or free air.
+No abscess or hematoma.
+Mild enlarged prostate gland.
+Normal appendix is well seen near the right upper quadrant.
+IMPRESSION:
+Fatty infiltration of the liver.
+Cholecystectomy.
+Normal appendix is well seen.
+The appendix is located adjacent to the inferior margin of the right hepatic lobe.
+Mild enteritis and mild mesenteric adenitis.
+Mild enlarged prostate gland.
+Mild left colon and sigmoid colon diverticulosis.
+Small left renal cortical cysts.
+No free fluid or free air.
+No abscess or hematoma.</pre></td><td><pre> Fatty infiltration of the liver, Cholecystectomy, Mild enteritis and mild mesenteric adenitis, Mild left colon and sigmoid colon diverticulosis, Small left renal cortical cysts</pre></td></tr>
+<tr><td>Final</td><td>XRAY FOOT R</td><td><pre>XRAY FOOT R
+Procedure: X-ray evaluation of the right foot performed on August 15, 2025.  3 views.
+HISTORY: Foot pain.  Symptoms for 3 days.
+FINDINGS:
+Mild osteoarthritis at the right first MTP joint.
+Mild soft tissue swelling along the medial aspect of the right first MTP joint.
+No lytic or blastic lesion.
+Small to medium size plantar spur.
+No acute fracture or dislocation.
+No lytic or blastic lesion.
+No foreign body.
+IMPRESSION:
+No acute fracture or dislocation.
+Small to medium sized plantar spur.
+Mild osteoarthritis at the right first MTP joint.
+No lytic or blastic lesion.
+No air in the soft tissues.
+No foreign body.</pre></td><td><pre> 1. Mild osteoarthritis at the right first MTP joint
+2. Mild soft tissue swelling along the medial aspect of the right first MTP joint
+3. Small to medium size plantar spur</pre></td></tr>
+<tr><td>Final</td><td>CT ABDOMEN &amp; PELVIS With IV Contrast</td><td><pre>CT ABDOMEN &amp; PELVIS With IV Contrast
+Procedure: CT of the abdomen and pelvis performed with IV contrast on August 15, 2025.  Examination performed with 5 mm axial imaging and sagittal and coronal reconstruction images.  Examination performed according to as low as reasonably achievable dose protocol.
+FINDINGS:
+Normal heart size
+No pericardial effusion.
+Clear lung bases.
+Fatty infiltration of the liver.
+No acute process seen in the gallbladder, spleen, pancreas, adrenal glands, and kidneys.  Small umbilical hernia contains only fat.
+Normal appendix is well seen.
+Small follicular cysts in the left ovary.
+Small cyst in the right ovary measures 2.2 cm in diameter.
+IUD in place.
+IUD in normal position.
+Bilateral lower pelvic phleboliths.
+Nonspecific a mild stranding in the mesenteric fat and along the lower left colic gutter suggestive of underlying enteritis with possible contribution from mild left colon colitis.
+No pneumatosis.
+No portal venous gas.
+No features of pancreatitis or cholecystitis
+Normal appearance to the bladder.
+No free fluid or free air.
+No abscess or hematoma.
+Small umbilical hernia contains only fat.
+IMPRESSION:
+Mild stranding in the left mesenteric fat and along the left colic gutter suggestive of underlying enteritis and mild colitis related changes.
+No abscess formation.
+No pneumatosis.
+Normal appendix is well seen.
+2.2 cm right ovarian cyst.
+IUD in place
+No bowel or renal obstruction.
+No free air, abscess, or hematoma.
+Fatty infiltration of the liver.</pre></td><td><pre> 1. Fatty infiltration of the liver
+2. Mild stranding in the left mesenteric fat and along the left colic gutter suggestive of underlying enteritis with possible contribution from mild left colon colitis
+3. Small cyst in the right ovary measures 2.2 cm in diameter</pre></td></tr>
+<tr><td>Final</td><td>US RLE VEN</td><td><pre>US RLE VEN
+REASON FOR EXAMINATION: Lower extremity swelling.
+COMPARISON: None available.
+TECHNIQUE:
+Sonographic evaluation of the right lower extremity veins was performed using high resolution B-mode imaging, along with pulse and color Doppler imaging.
+FINDINGS:
+Right lower extremity:
+The common femoral vein, femoral vein, popliteal vein and visualized posterior tibial/calf veins are patent.
+The saphenofemoral junction is unremarkable.
+REFERENCE:
+Deep veins include: common femoral vein, superficial femoral vein (also can be referred to as &quot;femoral vein&quot;), popliteal vein, posterior tibial vein
+Superficial veins include: greater and lesser saphenous veins
+IMPRESSION:
+1. No sonographic evidence for DVT in the right lower extremity veins.
+If symptoms persist or if clinically indicated, follow-up evaluation in 2-5 days can be considered.</pre></td><td><pre> &quot;No positive findings&quot;</pre></td></tr>
+<tr><td>Final</td><td>CT HEAD</td><td><pre>CT HEAD
+Procedure: CT brain performed without IV contrast on August 15, 2025.  Examination performed with 5 mm axial imaging.  Examination performed according to as low as reasonably achievable dose protocol.
+FINDINGS:
+Mild generalized brain volume loss consistent with age.
+No acute intracranial hemorrhage, mass, infarct, or edema.
+Small right anterior frontal scalp hematoma.
+Mild right periorbital soft tissue swelling consistent with posttraumatic edema.
+No fracture or foreign body.
+IMPRESSION:
+No acute process seen in the brain.
+Mild generalized brain volume loss consistent with age.
+Small right anterior frontal scalp hematoma.
+Mild right periorbital soft tissue swelling with soft tissue swelling also noted overlying the right nasal bone.
+No skull fracture or foreign body.</pre></td><td><pre> - Small right anterior frontal scalp hematoma
+- Mild right periorbital soft tissue swelling (consistent with posttraumatic edema)</pre></td></tr>
+<tr><td>Final</td><td>CT FACIAL BONES TRAUMA</td><td><pre>CT FACIAL BONES TRAUMA
+Procedure: CT facial bones performed without IV contrast on August 15, 2025.  Examination performed with axial imaging and sagittal and coronal reconstruction images.  Examination performed according to as low as reasonably achievable dose protocol.
+HISTORY: Fall.  Neck pain.  Facial injury.
+FINDINGS:
+Right periorbital soft tissue swelling consistent with posttraumatic edema.
+Soft tissue swelling also noted overlying the right nasal bone.
+Small right anterior frontal scalp hematoma.
+Intact globes.
+Intact mandible.
+Intact globes
+Intact optic nerves.
+No proptosis.
+Intact mandible.
+No acute foreign body.
+IMPRESSION:
+No acute facial bone fracture.
+Intact globes
+Intact mandible.
+Right periorbital soft tissue swelling consistent with posttraumatic edema.
+Small right anterior frontal scalp hematoma.</pre></td><td><pre> Right periorbital soft tissue swelling consistent with posttraumatic edema
+Small right anterior frontal scalp hematoma</pre></td></tr>
+<tr><td>Final</td><td>CT Cervical Spine TRAUMA</td><td><pre>CT Cervical Spine TRAUMA
+Procedure: CT cervical spine performed without IV contrast on August 15, 2025.  Axial imaging performed.  Sagittal coronal reconstruction images performed.  Examination performed according to as low as reasonably achievable dose protocol.
+FINDINGS:
+Normal alignment of the cervical vertebral bodies with no acute fracture or dislocation
+Degenerative disc disease in the mid and lower cervical spine levels
+No lytic or blastic lesion.
+Endplate and facet hypertrophic changes contribute to neural foraminal stenoses at the C5-6 and C6-7 levels.
+Normal thickness of the prevertebral soft tissues.
+No lytic or blastic lesion.
+No apical pneumothorax.
+IMPRESSION:
+No acute fracture or dislocation.
+Normal thickness of the prevertebral soft tissues
+No lytic or blastic lesion.
+Endplate and facet hypertrophic changes contribute to mild neural foraminal stenoses at the C5-6 and C6-7 levels.</pre></td><td><pre> - Degenerative disc disease in the mid and lower cervical spine levels
+- Endplate and facet hypertrophic changes contributing to neural foraminal stenoses at the C5-6 and C6-7 levels</pre></td></tr>
+<tr><td>Final</td><td>CT ABDOMEN &amp; PELVIS W/O IV C</td><td><pre>CT ABDOMEN &amp; PELVIS W/O IV C
+Procedure: CT of the abdomen and pelvis performed without IV contrast on August 15, 2025.  Examination performed with 5 mm axial imaging and sagittal and coronal reconstruction images.  Examination performed according to as low as reasonably achievable dose protocol.
+FINDINGS:
+Normal heart size.
+Fatty infiltration of the liver.
+No acute process seen in the gallbladder, spleen, pancreas, adrenal glands, and kidneys.
+Small linear dense bodies identified in the of the right adnexa could represent surgical clips.
+Bilateral lower pelvic phleboliths.
+No acute process seen in the uterus
+No free fluid or free air.
+No abscess or hematoma.
+No bowel or renal obstruction.
+Impression:
+Fatty infiltration of the liver.
+No renal, ureteral, or bladder stone.
+No features of acute appendicitis.
+Bilateral lower pelvic phleboliths with features suggesting postoperative change near the right adnexa
+No free fluid or free air.
+No abscess or hematoma.
+No bowel or renal obstruction.</pre></td><td><pre> - Fatty infiltration of the liver
+- Small linear dense bodies identified in the right adnexa (potential surgical clips)
+- Bilateral lower pelvic phleboliths with postoperative change near the right adnexa</pre></td></tr>
+<tr><td>Final</td><td>XRAY CHEST</td><td><pre>XRAY CHEST
+Procedure: Radiograph of the chest
+Findings:
+Lungs:
+Clear.
+Heart:
+Normal in appearance.
+Pleura:
+No pleural effusions.
+Bone:
+No fractures.
+Upper abdomen:
+No acute abnormality.
+Impression:
+No acute cardiopulmonary process.</pre></td><td><pre> No positive findings</pre></td></tr>
+<tr><td>Final</td><td>CT ABDOMEN &amp; PELVIS With IV Contrast</td><td><pre>CT ABDOMEN &amp; PELVIS With IV Contrast
+Procedure: CT of the abdomen and pelvis performed with IV contrast on August 15, 2025.  Examination performed with 5 mm axial imaging and sagittal and coronal reconstruction images.  Examination performed according to as low as reasonably achievable dose protocol.
+FINDINGS:
+Normal heart size with no pericardial effusion.
+Clear lung bases with no pleural effusion or lung base pneumothorax.
+No acute process seen in the liver, gallbladder, spleen, pancreas, adrenal glands, and kidneys.
+Small cyst at the upper pole and lower pole of the left kidney.
+Mild to moderate left colon and sigmoid colon diverticulosis.
+Left colon and sigmoid colon wall thickening with features of a mild colitis.
+Mild stranding noted along the colic gutter.
+Calcified plaque along the abdominal aorta and common iliac arteries with associated moderate stenosis.
+Normal appendix is well seen.
+No free fluid or free air.
+No abscess or hematoma.
+Lower pelvic phleboliths.
+IMPRESSION:
+Mild colitis involving the left colon with mild stranding noted along the left colic gutter.
+Mild to moderate left colon and sigmoid colon diverticulosis.
+No bowel or renal obstruction.
+Small sized hiatal hernia.
+Small left renal cortical cysts
+Normal appendix.
+No free fluid or free air.
+No abscess or hematoma.</pre></td><td><pre> Mild colitis involving the left colon with mild stranding noted along the left colic gutter
+Mild to moderate left colon and sigmoid colon diverticulosis
+Small sized hiatal hernia
+Small left renal cortical cysts</pre></td></tr>
+<tr><td>Final</td><td>CT ABDOMEN &amp; PELVIS W/O IV C</td><td><pre>CT ABDOMEN &amp; PELVIS W/O IV C
+Procedure: CT of the abdomen and pelvis performed without IV contrast on August 15, 2025.  Examination performed with axial imaging and sagittal and coronal reconstruction images.  Examination performed according to as low as reasonably achievable dose protocol.
+HISTORY: Abdominal pain.  Cholecystectomy.
+Findings:
+Normal heart size.
+Fatty infiltration of the liver.
+Cholecystectomy.
+No acute process seen in the spleen, pancreas, adrenal glands, and kidneys appear
+Normal appendix is well seen.
+Small umbilical hernia contains only fat.
+Right lower pelvic phleboliths.
+Mild left colon and sigmoid colon diverticulosis.
+Small right and left inguinal hernias containing only fat.
+No free fluid or free air.
+No abscess or hematoma.
+IMPRESSION:
+Cholecystectomy.
+No bowel or renal obstruction.
+No free fluid or free air.
+No abscess or hematoma.
+Mild left colon and sigmoid colon diverticulosis.
+Small right and left inguinal hernias containing only fat.
+Small umbilical hernia contains only fat.
+No features of enteritis or colitis
+No bowel or renal obstruction.</pre></td><td><pre> Fatty infiltration of the liver, Right lower pelvic phleboliths, Mild left colon and sigmoid colon diverticulosis</pre></td></tr>
+<tr><td>Final</td><td>US LLE VEN</td><td><pre>US LLE VEN
+Procedure: Venous duplex ultrasound evaluation of the left lower extremity performed on August 15, 2025.  Color-flow imaging performed.
+HISTORY: Left lower extremity swelling for one week.
+FINDINGS:
+Partial compression at the proximal left superficial femoral vein.
+Noncompressible mid and distal segments of the left superficial femoral vein and noncompressible left popliteal vein.  Findings consistent with underlying and deep disease throughout the left lower extremity including the mid to distal left superficial femoral vein, left popliteal vein, left peroneal vein, and left posterior tibial veins.
+IMPRESSION:
+Multiple DVTs identified throughout the left lower extremity distal to the left common femoral vein.</pre></td><td><pre> Multiple Deep Vein Thromboses (DVTs) identified throughout the left lower extremity distal to the left common femoral vein (specifically in the mid to distal left superficial femoral vein, left popliteal vein, left peroneal vein, and left posterior tibial veins). Partial compression at the proximal left superficial femoral vein. Noncompressible mid and distal segments of the left superficial femoral vein and noncompressible left popliteal vein.</pre></td></tr>
+<tr><td>Final</td><td>CT ABDOMEN &amp; PELVIS W/O IV C</td><td><pre>CT ABDOMEN &amp; PELVIS W/O IV C
+Procedure: CT of the abdomen and pelvis performed without IV contrast on August 15, 2025.  Examination performed with axial imaging and sagittal and coronal reconstruction images.  Examination performed according to as low as reasonably achievable dose protocol.
+HISTORY: Right-sided low back pain for 4 days.  Bladder pressure.  Urgency and frequency.  Burning sensation.
+FINDINGS:
+3 mm stone in the distal right ureter seen best on image 73, series 2.
+Mild right hydronephrosis and partial right renal obstruction.
+Normal heart size.
+No acute process seen in the liver, gallbladder, spleen, pancreas, adrenal glands, and left kidney.
+Calcified plaque along the abdominal aorta with no features of aneurysm.
+No retroperitoneal hemorrhage.
+Small umbilical hernia contains only fat.
+No bowel or left renal obstruction.
+Normal appendix is well seen.
+No free fluid or free air.
+No abscess or hematoma.
+IMPRESSION:
+Partial right renal obstruction due to a 3 mm stone in the distal right ureter.
+Mild right hydronephrosis and mild stranding noted around the right kidney and proximal right ureter.
+Small uterine fibroids with dense calcifications.
+Normal appendix.
+Very small umbilical hernia contains only fat.</pre></td><td><pre> 1. Partial right renal obstruction due to a 3 mm stone in the distal right ureter
+2. Mild right hydronephrosis (enlarged kidney due to obstruction or blockage)
+3. Small uterine fibroids with dense calcifications</pre></td></tr>
+<tr><td>Final</td><td>CT ABDOMEN &amp; PELVIS With IV Contrast</td><td><pre>CT ABDOMEN &amp; PELVIS With IV Contrast
+Procedure: CT of the abdomen and pelvis performed with IV contrast on August 15, 2025.  Examination performed with axial imaging.  Sagittal and coronal reconstruction images.  Examination performed according to as low as reasonably achievable dose protocol.
+HISTORY: Abdominal pain.  Nausea and vomiting.
+FINDINGS:
+Normal heart size
+Trace volume of pericardial fluid.
+Small sized hiatal hernia.
+No acute process seen in the spleen, adrenal glands, and kidneys.
+No acute process seen in the liver and gallbladder.
+Moderate to severe stranding around the pancreas with stranding noted to extend to the upper left colic gutter consistent with acute pancreatitis
+Normal appendix is well seen.
+Area of low-attenuation noted at the left uterine fundus most consistent with underlying fibroid.
+The fibroid measures approximately 4 cm x 4.1 cm.
+Small left adnexal cyst seen best on image 69, series 2 measures 1.7 cm in diameter.
+No abdominal aortic aneurysm or aortic dissection.
+Bilateral lower pelvic phleboliths.
+IMPRESSION:
+Moderate to severe acute pancreatitis.
+Fibroid uterus.
+1.7 cm left ovarian cyst.
+No pseudocyst formation.
+No cholecystitis or dilated pancreatic duct
+Normal appendix is well seen.
+No bowel or renal obstruction.
+No free air.</pre></td><td><pre> - Moderate to severe acute pancreatitis
+- Fibroid uterus measuring approximately 4 cm x 4.1 cm
+- 1.7 cm left ovarian cyst</pre></td></tr>
+<tr><td>Final</td><td>US LLE VEN</td><td><pre>US LLE VEN
+Procedure: Venous duplex ultrasound evaluation of the right and left lower extremity performed on August 15, 2025.  Color-flow imaging performed.
+HISTORY: Bilateral leg cramping.
+FINDINGS:
+Normal color flow imaging.  Normal venous compression and normal waveform augmentation.
+IMPRESSION:
+No DVT in the right and left lower extremity.</pre></td><td><pre> No positive findings (based on provided report)</pre></td></tr>
+<tr><td>Final</td><td>XRAY FOOT L</td><td><pre>XRAY FOOT L
+Procedure: X-ray evaluation of the left foot performed on August 15, 2025.  3 views.
+Findings:
+Intact left foot with no acute fracture or dislocation.
+No lytic or blastic lesion.
+No foreign body.
+No tibiotalar joint effusion.
+IMPRESSION:
+No acute fracture.
+No acute dislocation.
+No lytic or blastic lesion.
+No foreign body.</pre></td><td><pre> No positive findings</pre></td></tr>
+<tr><td>Final</td><td>XRAY LUMBAR SPINE</td><td><pre>XRAY LUMBAR SPINE
+Procedure: X-ray evaluation of the lumbar spine performed on August 15, 2025.  2 views.
+HISTORY: Low back pain.  Pain after injury.  Prior thoracic spine fracture.
+FINDINGS:
+Slight levoconvex curve at the mid lumbar spine.
+No lytic or blastic lesion.
+No foreign body.
+No chronic compression fracture deformity.
+No features of discitis.
+IMPRESSION:
+No acute fracture.
+No acute dislocation.
+Slight levoconvex curve at the mid lumbar spine.</pre></td><td><pre> &quot;Slight levoconvex curve at the mid lumbar spine&quot;</pre></td></tr>
+<tr><td>Final</td><td>CT ABDOMEN &amp; PELVIS With IV Contrast</td><td><pre>CT ABDOMEN &amp; PELVIS With IV Contrast
+PROCEDURE: CT of the abdomen and pelvis performed with IV contrast on August 15, 2025.  Examination performed with axial imaging.  Sagittal coronal reconstruction images performed.  Examination performed according to as low as reasonably achievable dose protocol.
+HISTORY: Right-sided abdominal pain for one week.
+FINDINGS:
+Normal heart size.
+No pericardial effusion.
+Cholecystectomy.
+Fatty infiltration of the liver.
+Ectatic common bile duct
+No acute process seen in the pancreas, spleen, adrenal glands, and kidneys.
+Mild generalized colon diverticulosis.
+Mild constipation throughout the colon.
+No free fluid or free air.
+No abscess or hematoma.
+Degenerative disc disease throughout the lumbar spine with chronic grade 1 anterolisthesis of L3 on L4 and L4 on L5.
+Facet hypertrophic changes in the mid and lower lumbar spine levels.
+No lytic or blastic lesion.
+No features of acute appendicitis.
+IMPRESSION:
+Small sized hiatal hernia.
+Cholecystectomy.
+Mild generalized colon diverticulosis.
+Mild constipation throughout the colon.
+Chronic grade 1 anterolisthesis of L3 on L4 and L4 on L5.
+Small umbilical hernia contains only fat.
+Small bands of scar versus atelectasis at the lung bases.
+Fatty infiltration of the liver.</pre></td><td><pre> - Cholecystectomy (surgical removal of the gallbladder, not necessarily abnormal but clinically significant)
+- Fatty infiltration of the liver
+- Ectatic common bile duct
+- Degenerative disc disease throughout the lumbar spine with chronic grade 1 anterolisthesis of L3 on L4 and L4 on L5
+- Small umbilical hernia contains only fat (although it&#x27;s small, a hernia is still a positive finding)
+- Small bands of scar versus atelectasis at the lung bases</pre></td></tr>
+<tr><td>Final</td><td>CTA Chest</td><td><pre>CTA Chest
+Procedure: CT angiography of the chest performed with IV contrast on August 15, 2025.  Examination performed with 1.25 mm axial imaging.  Sagittal coronal reconstruction images performed.
+HISTORY: Shortness of breath.  Tachycardia.  Recent surgery.
+FINDINGS:
+Airspace consolidation in the left lower lobe consistent with left lower lobe pneumonia.
+Multiple air bronchograms in the left lower lobe
+Small left pleural effusion.
+Normal heart size.
+No pericardial effusion.
+No thoracic aortic aneurysm or dissection.
+No pulmonary embolus
+Bilateral breast implants
+No pneumothorax.
+Small cystic nodule in the right thyroid lobe.
+Small subcarinal and left hilar nodes.
+IMPRESSION:
+Significant airspace consolidation the left lower lobe consistent with pneumonia.
+Mild left hilar and subcarinal adenopathy.
+Small left pleural effusion.
+No thoracic aortic aneurysm or dissection.
+No pulmonary embolus.</pre></td><td><pre> - Airspace consolidation in the left lower lobe consistent with left lower lobe pneumonia
+- Multiple air bronchograms in the left lower lobe
+- Small left pleural effusion
+- Small cystic nodule in the right thyroid lobe
+- Mild left hilar and subcarinal adenopathy (lymph node enlargement)</pre></td></tr>
+<tr><td>Final</td><td>XRAY FOOT R</td><td><pre>XRAY FOOT R
+Procedure: X-ray evaluation of the right foot performed on August 15, 2025.  3 images.
+HISTORY: Trauma.  Second toe pain.
+FINDINGS:
+Mild soft tissue swelling noted to surround the phalanges of the right second toe consistent with posttraumatic edema.
+No acute fracture.
+No acute dislocation.
+No lytic or blastic lesion.
+No foreign body.
+IMPRESSION:
+No acute fracture.
+No acute dislocation.
+Soft tissue swelling noted to surround the phalanges of the right second toe consistent with posttraumatic edema.</pre></td><td><pre> Soft tissue swelling noted to surround the phalanges of the right second toe consistent with posttraumatic edema</pre></td></tr>
+<tr><td>Final</td><td>XRAY LUMBAR SPINE</td><td><pre>XRAY LUMBAR SPINE
+PROCEDURE: X-ray evaluation of the thoracic spine and x-ray evaluation of the lumbar spine performed without IV contrast on August 15, 2025.  Multiple views.
+HISTORY: Low back pain.  Upper back pain.  Upper and lower extremity numbness for 6 months.  No known injury.
+FINDINGS:
+Near anatomic alignment of the thoracic vertebral bodies.
+Slight levoconvex curve at the upper thoracic spine.
+No acute fracture or dislocation.
+No chronic compression fracture deformity.
+No lytic or blastic lesion.
+Slight dextroconvex curve at the mid lumbar spine.
+Moderate degenerative disc disease at the L4-L5 level with associated disc height reduction.
+Endplate hypertrophic changes at the L4-5 level contributes to bilateral neural foraminal stenoses.
+Endplate and facet hypertrophic changes at the L5-S1 level contribute to a bilateral neural foraminal stenoses.
+No acute or chronic compression fracture deformity.
+No lytic or blastic lesion.
+No foreign body.
+IMPRESSION:
+Intact thoracic spine with no acute fracture or dislocation.
+Intact lumbar spine with no acute fracture or dislocation.
+Slight levoconvex curve at the upper thoracic spine.
+Significant disc height reduction at the L4-5 level.
+Endplate and facet hypertrophic changes contribute to mild bilateral neural foraminal stenoses at the L4-5 and L5-S1 levels.
+No lytic or blastic lesion.
+No features of discitis.
+No acute foreign body.</pre></td><td><pre> - Moderate degenerative disc disease at the L4-L5 level
+- Endplate hypertrophic changes at the L4-5 level contributing to bilateral neural foraminal stenoses
+- Endplate and facet hypertrophic changes at the L5-S1 level contributing to bilateral neural foraminal stenoses
+- Significant disc height reduction at the L4-5 level
+- Mild bilateral neural foraminal stenoses at the L4-5 and L5-S1 levels</pre></td></tr>
+<tr><td>Final</td><td>CT HEAD</td><td><pre>CT HEAD
+Procedure: CT of the brain performed without IV contrast on August 15, 2025.  Examination performed with axial imaging.  Examination performed according to as low as reasonably achievable dose protocol.
+HISTORY: Fall.  Head injury.
+FINDINGS:
+Mild generalized brain volume loss
+Mild chronic small vessel ischemic type changes in the white matter.
+Small left anterior frontal scalp hematoma.
+No foreign body.
+IMPRESSION:
+No acute process seen in the brain.
+No acute hemorrhage, mass, infarct, or edema.
+Small left anterior frontal scalp hematoma.
+No skull fracture.</pre></td><td><pre> Small left anterior frontal scalp hematoma
+Mild chronic small vessel ischemic type changes in the white matter
+Mild generalized brain volume loss</pre></td></tr>
+<tr><td>Final</td><td>CT CERVICAL SPINE</td><td><pre>CT CERVICAL SPINE
+Procedure: CT of the cervical spine performed without IV contrast on August 15, 2025.  Axial imaging and sagittal and coronal reconstruction images performed.  Examination performed according to as low as reasonably achievable dose protocol.
+HISTORY: Fall.  Neck injury.  Limited range of motion.  Head injury.
+FINDINGS:
+Anatomic alignment of the cervical vertebral bodies with no acute fracture or dislocation.
+Normal thickness of the prevertebral soft tissues.
+No lytic or blastic lesion.
+No foreign body.
+Partial opacification of the right mastoid air cells
+No apical pneumothorax.
+IMPRESSION:
+No acute cervical spine fracture or dislocation.
+No apical pneumothorax.
+No foreign body.</pre></td><td><pre> Partial opacification of the right mastoid air cells</pre></td></tr>
+<tr><td>Final</td><td>CT LUMBAR SPINE</td><td><pre>CT LUMBAR SPINE
+Procedure: CT of the lumbar spine performed without IV contrast on August 15, 2025.  Axial imaging and sagittal and coronal reconstruction images performed.  Examination performed according to as low as reasonably achievable dose protocol.
+HISTORY: Fall.  Back injury.  Limited range of motion.
+FINDINGS:
+Anatomic alignment of the lumbar vertebral bodies with no acute fracture or dislocation.
+Mild degenerative disc disease throughout the lumbar spine with vacuum type changes at the L1-L2 level.
+No lytic or blastic lesion.
+No foreign body.
+IMPRESSION:
+No acute fracture.
+No acute dislocation.
+Mild degenerative disc disease throughout the lumbar spine.
+No chronic compression fracture deformity.
+No lytic or blastic lesion.</pre></td><td><pre> Mild degenerative disc disease throughout the lumbar spine with vacuum type changes at the L1-L2 level</pre></td></tr>
+<tr><td>Final</td><td>XRAY NASAL BONES</td><td><pre>XRAY NASAL BONES
+Procedure: X-ray evaluation of the nasal bones performed on August 15, 2025.  3 views.
+HISTORY: Nose injury.
+FINDINGS:
+Intact nasal bones with no acute fracture or dislocation.
+Midline position of the nasal septum.
+Intact mandible.
+No foreign body.
+IMPRESSION:
+Intact nasal bones with no acute fracture.
+No acute foreign body.</pre></td><td><pre> No positive findings</pre></td></tr>
+<tr><td>Final</td><td>XRAY CHEST</td><td><pre>XRAY CHEST
+PROCEDURE: X-ray evaluation of the chest and left RIBS performed on August 15, 2020 2025.  5 images.
+HISTORY: Left rib pain for one day.
+FINDINGS:
+Normal heart size.
+No lobar consolidation or edema.
+No pleural effusion or pneumothorax.
+Left shoulder arthroplasty.
+Intact left ribs with no acute fracture.
+Mild levoconvex curvature at the cervicothoracic spine junction.
+Mild osteoarthritis at the right glenohumeral joint.
+Surgical clips in the right upper quadrant.
+IMPRESSION:
+Normal heart size.
+No lobar consolidation or edema.
+No pleural effusion.
+No pneumothorax.
+Intact left shoulder arthroplasty components.
+Intact left ribs with no acute fracture.</pre></td><td><pre> Mild levoconvex curvature at the cervicothoracic spine junction, Mild osteoarthritis at the right glenohumeral joint, Surgical clips in the right upper quadrant (while not a pathological finding per se, it is clinically significant as it indicates previous surgery)</pre></td></tr>
+<tr><td>Preliminary</td><td>XRAY CHEST</td><td><pre>XRAY CHEST
+Normal heart size
+Mild hypoinflated lungs.
+Mild central pulmonary vascular congestion.
+Focal airspace opacity in the lateral aspect of the right midlung could represent focal scarring versus atelectasis
+Early pneumonia is not excluded.
+Prior fracture involving the right lateral sixth and seventh ribs.
+No pleural thickening.
+No pleural effusion.
+No pneumothorax.
+No free air in the upper abdomen.</pre></td><td><pre> 1. Focal airspace opacity in the lateral aspect of the right midlung (potential for focal scarring or atelectasis)
+2. Mild central pulmonary vascular congestion
+3. Prior fracture involving the right lateral sixth and seventh ribs</pre></td></tr>
+<tr><td>Preliminary</td><td>XRAY RIBS L</td><td><pre>XRAY RIBS L
+Normal heart size
+Small bands of scar versus atelectasis at the lung bases.
+No pleural effusion or pneumothorax.
+Emphysematous changes in the upper lobes.
+Old healed left mid clavicle fracture.
+Intact left ribs with no acute fracture or dislocation.
+No acute foreign body.</pre></td><td><pre> 1. Emphysematous changes in the upper lobes
+2. Old healed left mid clavicle fracture</pre></td></tr>
+<tr><td>Preliminary</td><td>CT ABDOMEN &amp; PELVIS W/O IV C</td><td><pre>CT ABDOMEN &amp; PELVIS W/O IV C
+Normal heart size.
+No acute process seen in the liver, spleen, pancreas, adrenal glands, and kidneys.
+Cholecystectomy clips in the right upper quadrant.
+Nonspecific vague area of relative decreased attenuation in the liver parenchyma anterior to the gallbladder fossa seen best on image 54, series 605 and this could represent a small mass or complex cyst estimated to measure 26 x 13 mm.
+Normal appendix is well seen.
+No bowel or renal obstruction.
+No acute process seen in the bladder, prostate gland, and seminal vesicles.
+Right lower pelvic phleboliths.
+No free fluid or free air.
+No abscess or hematoma.
+Anatomic alignment of the lumbar vertebral bodies with no acute fracture or dislocation.
+Mild bilateral neural foraminal narrowing at the L4-5 and L5-S1 levels with contribution from small posterior lateral disc bulge components.
+No acute process seen in the L flank area.</pre></td><td><pre> - Nonspecific vague area of relative decreased attenuation in the liver parenchyma anterior to the gallbladder fossa, measuring 26 x 13 mm (potential small mass or complex cyst)
+- Right lower pelvic phleboliths</pre></td></tr>
+<tr><td>Final</td><td>XRAY FOOT R</td><td><pre>XRAY FOOT R
+PROCEDURE: X-ray evaluation of the right foot performed on August 15, 2025.  3 images
+HISTORY: Foot pain.  Fall.
+FINDINGS:
+Acute transverse fracture across the base of the right fifth metatarsal bone with some mild distraction of the fracture component.
+Mild soft tissue swelling along the lateral aspect of the right foot adjacent to the right fifth metatarsal bone.
+No lytic or blastic lesion.
+No foreign body.
+IMPRESSION:
+Acute transverse fracture across the base of the right fifth metatarsal bone with adjacent soft tissue swelling.
+No acute dislocation.
+No foreign body.</pre></td><td><pre> 1. Acute transverse fracture across the base of the right fifth metatarsal bone
+2. Mild soft tissue swelling along the lateral aspect of the right foot adjacent to the right fifth metatarsal bone</pre></td></tr>
+<tr><td>Preliminary</td><td>CT ABDPELVIS TRAUMA</td><td><pre>CT ABDPELVIS TRAUMA
+Normal heart size.
+No pericardial effusion.
+Small bilateral renal cortical cysts.
+Patent abdominal aorta with no aneurysm or dissection.
+Mild constipation throughout the colon.
+No solid organ injury identified.
+Mild constipation throughout the colon.
+IVC filter in place.
+Mild enlarged prostate gland.
+Degenerative disc disease in the lumbar spine with endplate and facet hypertrophic changes.
+No free fluid or free air.
+No abscess or hematoma.
+Mild constipation throughout the colon.
+Small umbilical hernia contains only fat.
+No features of acute appendicitis.
+No acute process seen in the left flank area.</pre></td><td><pre> - Degenerative disc disease in the lumbar spine with endplate and facet hypertrophic changes
+- Mild enlarged prostate gland
+- Small umbilical hernia contains only fat</pre></td></tr>
+<tr><td>Preliminary</td><td>CT CERVICAL SPINE</td><td><pre>CT CERVICAL SPINE
+Negative for acute fracture or traumatic malalignment.
+Craniocervical junction: normal
+Atlantodental interval: normal
+Odontoid: normal
+Alignment: normal
+Vertebral bodies: Osteopenia.  Normal heights.  No fracture
+Posterior elements: normal
+Disc spaces: normal
+Soft tissues: normal</pre></td><td><pre> Osteopenia (reduced bone mineral density) in the vertebral bodies</pre></td></tr>
+<tr><td>Preliminary</td><td>CT CHEST</td><td><pre>CT CHEST
+Status post median sternotomy with aortic valve replacement and ascending aortic graft.
+Small amount of fluid about the graft, likely postsurgical.
+The sternotomy wound is healing.  No abscess is identified.
+Small to moderate volume left pleural effusion with left lower lobe atelectasis.
+Centrilobular groundglass opacities and nodules in the left upper lobe and lingula.  Probable pneumonia.
+Mucus plugging in the right lower lobe.
+Rightward curvature of the thoracic spine.  No acute fracture or traumatic malalignment.</pre></td><td><pre> 1. Small to moderate volume left pleural effusion
+2. Left lower lobe atelectasis
+3. Centrilobular groundglass opacities and nodules in the left upper lobe and lingula (probable pneumonia)
+4. Mucus plugging in the right lower lobe
+5. Rightward curvature of the thoracic spine</pre></td></tr>
+<tr><td>Preliminary</td><td>CT HEAD</td><td><pre>CT HEAD
+No acute intracranial abnormality.
+No acute intracranial hemorrhage or extra-axial collection.
+Normal gray-white matter differentiation.  No CT findings for acute territorial infarct.
+Normal ventricular size.  No midline shift or mass-effect.
+Intact calvarium.
+Normal globes and orbits.
+Paranasal sinuses and mastoid air cells are clear.</pre></td><td><pre> No positive findings</pre></td></tr>
+<tr><td>Preliminary</td><td>CT HEAD TRAUMA</td><td><pre>CT HEAD TRAUMA
+No acute intracranial abnormality.
+No acute intracranial hemorrhage or extra-axial collection.
+Chronic small peripheral left cerebellar infarct.
+No CT findings for acute territorial infarct.
+Chronic appearing lacunar infarcts in the basal ganglia are noted bilaterally.
+Normal ventricular size.  No midline shift or mass-effect.
+Periventricular white matter hypoattenuation is nonspecific and likely due to chronic microvascular changes.
+Intact calvarium.
+Normal globes and orbits.
+Paranasal sinuses and mastoid air cells are clear.</pre></td><td><pre> - Chronic small peripheral left cerebellar infarct
+- Chronic appearing lacunar infarcts in the basal ganglia bilaterally (bilateral basal ganglia infarcts)</pre></td></tr>
+<tr><td>Final</td><td>XRAY CHEST</td><td><pre>XRAY CHEST
+Procedure: Chest x-ray evaluation performed on August 15, 2025.  Single view.
+HISTORY: Low oxygen saturation at birth.  Full-term C-section.
+FINDINGS:
+Normal heart size.
+Normal cardiothymic size and contour.
+Very mild central pulmonary vascular congestion.
+No edema or pneumonia.  No pleural effusion or pneumothorax
+Enteric drain in place with tip to the stomach.
+No fracture or dislocation.
+IMPRESSION:
+No acute process seen in the chest.
+No lobar consolidation or edema.
+Enteric drain in place with tip to the stomach.
+Normal cardiothymic size and contour.</pre></td><td><pre> Very mild central pulmonary vascular congestion</pre></td></tr>
+<tr><td>Preliminary</td><td>CT ABDPELVIS With Contrast</td><td><pre>CT ABDPELVIS With Contrast
+Compression deformities at L1, L3, and L4, age indeterminate.
+Mild central canal stenosis at T12-L1 due to retropulsion of bony fragments.
+Low-attenuation lesion in the right adnexa measuring 1.2 x 1.6 cm.  Consider follow-up ultrasound if not recently performed or no remote priors are available for comparison.
+Normal spleen, pancreas, gallbladder.
+A subcentimeter lesion in segment 6 of the liver is too small to characterize accurately and statistically benign.
+Normal adrenal glands, kidneys, ureters, urinary bladder.
+No free intraperitoneal air, fluid, or blood.
+Normal bowel.
+Appendix is not seen.
+No acute osseous injury.</pre></td><td><pre> 1. Compression deformities at L1, L3, and L4 (potential spinal abnormality)
+2. Mild central canal stenosis at T12-L1 due to retropulsion of bony fragments (spinal abnormality)
+3. Low-attenuation lesion in the right adnexa measuring 1.2 x 1.6 cm (potential mass or cyst)
+4. Subcentimeter lesion in segment 6 of the liver (potential liver lesion, although too small to characterize accurately)</pre></td></tr>
+<tr><td>Final</td><td>CT BRAIN</td><td><pre>CT BRAIN
+CLINICAL HISTORY: AMS, HEADACHE, DIZZY, OFF BALANCE
+COMPARISON: None available.
+TECHNIQUE:  Noncontrast head CT was obtained. Multiplanar reformats were generated. Limited exposure control, adjustment of the mA and/or KV according to patient size or use of iterative reconstruction technique was utilized.
+FINDINGS: No acute intracranial hemorrhage or extra-axial collection.
+Normal gray-white matter differentiation.  No CT findings for acute territorial infarct.
+Normal ventricular size.  No midline shift or mass-effect.
+Periventricular white matter hypoattenuation is nonspecific and likely due to chronic microvascular changes.
+Intact calvarium.
+Normal globes and orbits.
+Paranasal sinuses and mastoid air cells are clear.
+IMPRESSION:
+NO ACUTE INTRACRANIAL ABNORMALITY.</pre></td><td><pre> Periventricular white matter hypoattenuation (chronic microvascular changes)</pre></td></tr>
+<tr><td>Final</td><td>XRAY CHEST</td><td><pre>XRAY CHEST
+Procedure: X-ray evaluation of the chest and pelvis performed on August 15, 2025.  Multiple views.
+HISTORY: Weakness and dizziness.  Fall 3 times today.
+FINDINGS:
+Intact pelvis with no acute fracture or dislocation.
+Intact SI joints and intact pelvic symphysis.
+No lytic or blastic lesion.
+No acute foreign body.
+Mild enlarged heart size
+Hypoinflated lungs.
+No lobar consolidation or edema.
+Mild elevated right hemidiaphragm.
+No pleural effusion or pneumothorax
+No fracture or dislocation.
+Impression:
+Mild enlarged heart size.
+Elevated right hemidiaphragm.
+No lobar consolidation or edema.
+No pleural effusion or pneumothorax
+Intact pelvis with no acute fracture.
+No acute dislocation.
+No acute foreign body.</pre></td><td><pre> Mild enlarged heart size, Hypoinflated lungs, Mild elevated right hemidiaphragm</pre></td></tr>
+<tr><td>Preliminary</td><td>XRay Chest AP Portable STAT</td><td><pre>XRay Chest AP Portable STAT
+Endotracheal tube tip is 2.7 cm above the carina.
+Orogastric tube tip is in the stomach.
+Right internal jugular vein central venous catheter tip is in the lower SVC.
+Pleural effusions, right larger than left.
+No definite pneumothorax on this supine radiograph.
+Mild perihilar groundglass opacities.
+Normal heart size.</pre></td><td><pre> - Pleural effusions (right larger than left)
+- Mild perihilar groundglass opacities</pre></td></tr>
+<tr><td>Final</td><td>CT BRAIN</td><td><pre>CT BRAIN
+CLINICAL HISTORY: Weak, dizzy, fell.  Loss of consciousness.
+COMPARISON: None available.
+TECHNIQUE:  Noncontrast head CT was obtained. Multiplanar reformats were generated. Limited exposure control, adjustment of the mA and/or KV according to patient size or use of iterative reconstruction technique was utilized.
+FINDINGS:
+The posterior aspect of the cerebellum is not captured on this exam.
+No acute intracranial hemorrhage or extra-axial collection.
+Bilateral basal ganglial calcifications.
+Normal gray-white matter differentiation.  No CT findings for acute territorial infarct.
+Normal ventricular size.  No midline shift or mass-effect.
+Intact calvarium.
+Normal globes and orbits post lens removal.
+Mucosal thickening in the ethmoid air cells and sphenoid sinuses
+IMPRESSION:
+NO ACUTE INTRACRANIAL ABNORMALITY.</pre></td><td><pre> - Bilateral basal ganglial calcifications
+- Mucosal thickening in the ethmoid air cells and sphenoid sinuses</pre></td></tr>
+<tr><td>Preliminary</td><td>CTA Abd-Pelvis for Dissection</td><td><pre>CTA Abd-Pelvis for Dissection
+cancelled</pre></td><td><pre> No positive findings (as the CTA Abd-Pelvis was cancelled)</pre></td></tr>
+<tr><td>Preliminary</td><td>CTA Abd-Pelvis for Dissection</td><td><pre>CTA Abd-Pelvis for Dissection
+Aorta is normal.  No dissection or aneurysm is seen.
+Less than 50% stenosis of the common hepatic and splenic arteries, which arise separately from the aorta.
+SMA and renal arteries are patent.
+IMA is patent.
+Fatty liver.
+Spleen spleen is normal.
+Fatty atrophy of the pancreas.
+Status post cholecystectomy.
+Adrenal glands, kidneys, ureters, urinary bladder are normal.
+Moderate amount of stool in the colon.
+No bowel obstruction or acute inflammatory abnormality in the bowel.
+Status post appendectomy.
+Degenerative changes in the lumbar spine.
+Status post hysterectomy.</pre></td><td><pre> - Fatty liver
+- Fatty atrophy of the pancreas</pre></td></tr>
+<tr><td>Final</td><td>XRAY ANKLE R</td><td><pre>XRAY ANKLE R
+Procedure: X-ray evaluation of the right ankle performed on August 15, 2025.  3 images.
+HISTORY: Lateral right ankle pain.  Rolled ankle.  Volleyball practice injury.  Unable to bear weight.
+FINDINGS:
+Mild soft tissue swelling overlying the lateral malleolus
+No acute fracture.
+No acute dislocation.
+No tibiotalar joint effusion.
+IMPRESSION:
+No acute fracture.
+No acute dislocation.
+Mild soft tissue swelling overlying the lateral malleolus</pre></td><td><pre> Mild soft tissue swelling overlying the lateral malleolus</pre></td></tr>
+<tr><td>Preliminary</td><td>CTA CHEST - PE</td><td><pre>CTA CHEST - PE
+No pulmonary embolism.
+Severe coronary atherosclerotic calcification.
+No thoracic aortic aneurysm. Unable to evaluate for dissection given lack of aortic contrast opacification.
+No airspace disease or congestive heart failure.
+No pleural effusion or pneumothorax.
+No adenopathy.
+Upper abdomen without acute process.
+Bones without acute process.
+To TALK to On Call Radiologist:(800)609-4195</pre></td><td><pre> Severe coronary atherosclerotic calcification</pre></td></tr>
+<tr><td>Preliminary</td><td>CT HEAD</td><td><pre>CT HEAD
+No evidence of acute cortical CVA,intracranial hemorrhage or mass effect.
+No evidence of skull fracture.
+Mild age-related parenchymal volume loss.
+Visualized paranasal sinuses and mastoid air cells clear.
+To TALK to On Call Radiologist:(800)609-4195</pre></td><td><pre> No positive findings</pre></td></tr>
+<tr><td>Preliminary</td><td>CT ABDPELVIS With Contrast</td><td><pre>CT ABDPELVIS With Contrast
+No evidence of bowel obstruction,hernia,free air,or free fluid.
+No evidence of appendicitis.
+No hydronephrosis. 5 mm left renal calculus and left parapelvic renal cyst.
+Gallbladder is not dilated.
+No acute inflammatory process.
+Visualized lung bases clear.
+To TALK to On Call Radiologist:(800)609-4195</pre></td><td><pre> Left renal calculus and left parapelvic renal cyst</pre></td></tr>
+<tr><td>Preliminary</td><td>CT ABDOMEN &amp; PELVIS With IV Contrast</td><td><pre>CT ABDOMEN &amp; PELVIS With IV Contrast
+Small volume fluid diffusely in nondilated small bowel and colon, consistent with nonspecific enteritis.
+No free air or fluid.
+No thickened bowel or evidence of appendicitis. Normal appendix.
+No focal inflammatory changes.
+No bowel obstruction.
+No urinary tract calculi or hydronephrosis.
+Lung bases show no acute process.
+To TALK to On Call Radiologist:(800)609-4195</pre></td><td><pre> &quot;Small volume fluid diffusely in nondilated small bowel and colon, consistent with nonspecific enteritis&quot;</pre></td></tr>
+<tr><td>Preliminary</td><td>CT ABDOMEN &amp; PELVIS With IV Contrast</td><td><pre>CT ABDOMEN &amp; PELVIS With IV Contrast
+A heterogeneous mass in the uterus measures approximately 9.2 x 8.7 x 10 1 cm.  It appears to be in the myometrium, indicating a fibroid.  Confirmation of location is suggested with MRI, given the size of the lesion, or with ultrasound.
+Gas in the urinary bladder could be due to infection.
+Liver, spleen, pancreas are normal.
+Status post cholecystectomy.
+A cyst is located in the right kidney.  Left kidney is normal.  Ureters are normal.
+Bowel is normal in caliber and wall thickness.
+An appendicolith is noted in the otherwise normal appendix.
+No acute osseous abnormality.</pre></td><td><pre> - Heterogeneous mass (fibroid) in the uterus, measuring approximately 9.2 x 8.7 x 10.1 cm
+- Gas in the urinary bladder, possibly due to infection
+- Cyst in the right kidney
+- Appendicolith noted in the appendix</pre></td></tr>
+<tr><td>Preliminary</td><td>CT ABDOMEN &amp; PELVIS With IV Contrast</td><td><pre>CT ABDOMEN &amp; PELVIS With IV Contrast
+Dilated gallbladder.  Cholelithiasis.  No pericholecystic fluid or evidence of wall thickening.
+No urinary tract calculi or hydronephrosis. Moderate atrophy of right kidney.
+Postsurgical changes in the pelvis.
+No free air or fluid.
+No thickened bowel or evidence of appendicitis. Normal appendix.
+No inflammatory changes.
+No bowel obstruction.
+Lung bases show no acute process.
+To TALK to On Call Radiologist:(800)609-4195</pre></td><td><pre> - Dilated gallbladder
+- Cholelithiasis (gallstones)</pre></td></tr>
+<tr><td>Final</td><td>CT HEAD TRAUMA</td><td><pre>CT HEAD TRAUMA
+CLINICAL HISTORY: Fall.
+COMPARISON: None available.
+TECHNIQUE:  Noncontrast head CT was obtained.  Limited exposure control, adjustment of the mA and/or KV according to patient size or use of iterative reconstruction technique was utilized.
+FINDINGS: No acute intracranial hemorrhage or extra-axial collection.
+Normal gray-white matter differentiation.  No CT findings for acute territorial infarct.
+Normal ventricular size.  No midline shift or mass-effect.
+Intact calvarium.
+Normal globes and orbits.
+Paranasal sinuses and mastoid air cells are clear.
+IMPRESSION:
+NO ACUTE INTRACRANIAL ABNORMALITY.</pre></td><td><pre> &quot;No positive findings&quot;</pre></td></tr>
+<tr><td>Preliminary</td><td>CT HEAD TRAUMA</td><td><pre>CT HEAD TRAUMA
+No evidence of acute cortical CVA,mass effect,intracranial hemorrhage or skull fracture.
+Moderate age-related parenchymal volume loss.
+Visualized paranasal sinuses and mastoid air cells clear.
+To TALK to On Call Radiologist:(800)609-4195</pre></td><td><pre> No positive findings (as per the given rules)</pre></td></tr>
+<tr><td>Preliminary</td><td>CT CHEST</td><td><pre>CT CHEST
+1. No pulmonary embolism.
+2. No thoracic aorta aneurysm or dissection.
+3. Clear lungs,aside from minimal bibasilar atelectasis.
+4. No pleural or pericardial effusion.
+To TALK to On Call Radiologist:(800)609-4195</pre></td><td><pre> Minimal bibasilar atelectasis</pre></td></tr>
+<tr><td>Preliminary</td><td>CT ABDOMEN &amp; PELVIS W/O IV C</td><td><pre>CT ABDOMEN &amp; PELVIS W/O IV C
+Multiple peritoneal masses suspicious for neoplasm, in the lower abdomen.  The largest is 6.5 cm, example axial image 120.
+No urinary tract calculi or hydronephrosis.
+Cholelithiasis.  Gallbladder is not dilated.
+No inflammatory changes.
+No free air or fluid.
+Diverticulosis.
+No dilated bowel. No thickened bowel.
+No evidence of appendicitis.
+Small hiatal hernia.
+Lung bases clear.
+To TALK to On Call Radiologist:(800)609-4195</pre></td><td><pre> - Multiple peritoneal masses suspicious for neoplasm (size 6.5 cm on axial image 120)
+- Cholelithiasis (presence of gallstones)</pre></td></tr>
+<tr><td>Preliminary</td><td>CT HEAD</td><td><pre>CT HEAD
+cancelled</pre></td><td><pre> No positive findings (based on the provided CT Head report)</pre></td></tr>
+<tr><td>Preliminary</td><td>CT FACIAL BONES TRAUMA</td><td><pre>CT FACIAL BONES TRAUMA
+No acute fracture or dislocation.
+No radiopaque foreign body.
+No evidence of intraorbital injury.  Ocular globes are symmetric.
+Left periorbital swelling.</pre></td><td><pre> Left periorbital swelling</pre></td></tr>
+<tr><td>Preliminary</td><td>CT ABDOMEN &amp; PELVIS With IV Contrast</td><td><pre>CT ABDOMEN &amp; PELVIS With IV Contrast
+There is right distal ureteric obstructing stone measuring 6 mm.  There is moderate hydronephrosis of the right kidney.  There is mildly delayed nephrogram of the right kidney.
+Nonobstructing right nephrolithiasis measuring up to 2 mm.
+Left L5 pars interarticularis defect is seen.</pre></td><td><pre> 1. Right distal ureteric obstructing stone measuring 6 mm
+2. Moderate hydronephrosis of the right kidney
+3. Mildly delayed nephrogram of the right kidney
+4. Nonobstructing right nephrolithiasis (kidney stones) measuring up to 2 mm
+5. Left L5 pars interarticularis defect</pre></td></tr>
+<tr><td>Preliminary</td><td>CT NECK</td><td><pre>CT NECK
+2 cm right peritonsillar abscess.
+Patent airway.  Normal epiglottis.
+Parotid and submadibular glands unremarkable.
+Carotid space normal with patent carotid arteries and jugular veins.
+Mild right cervical adenopathy.
+Lung apices are clear.
+To TALK to On Call Radiologist:(800)609-4195</pre></td><td><pre> 2 cm right peritonsillar abscess
+Mild right cervical adenopathy</pre></td></tr></tbody>
+</table>
+</body>
+</html>
